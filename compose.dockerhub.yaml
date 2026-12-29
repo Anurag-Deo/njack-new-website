@@ -1,0 +1,6 @@
+services:
+  frontend:
+    image: "docker.io/thekartik747/njack:frontend-${NJACK_RELEASE:?Set NJACK_RELEASE to a published NJACK release}"
+
+  njack-backend:
+    image: "docker.io/thekartik747/njack:backend-${NJACK_RELEASE:?Set NJACK_RELEASE to a published NJACK release}"

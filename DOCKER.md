@@ -11,6 +11,24 @@ curl --fail http://127.0.0.1:3000/api/health
 
 The default bind address is `127.0.0.1:3000`. Point the college server's HTTPS reverse proxy for `njack.iitp.ac.in` at that address. Set `NJACK_PORT` if the host port is already used. If the reverse proxy runs on another host, set `NJACK_BIND_ADDRESS` to the interface address it can reach. These two settings can go in a `.env` file next to `compose.yaml`.
 
+## Publish and deploy through Docker Hub
+
+Both images use the private repository `thekartik747/njack`. Release `v1.0.0` uses the tags `frontend-v1.0.0` and `backend-v1.0.0`.
+
+Create `njack` as a private repository in the `thekartik747` Docker Hub namespace. Add a Docker Hub access token with Read and Write access as the GitHub Actions secret `DOCKERHUB_TOKEN`. In GitHub Actions, run **Publish NJACK to Docker Hub** on `master` with the desired release tag. Wait for both image checks to pass before deploying that release. The workflow builds for Linux x86-64 and ARM64.
+
+Grant the server team's Docker Hub accounts access to the private repository. In the matching checkout on the college server, sign in with an authorized account and set the release to deploy.
+
+```sh
+docker login
+export NJACK_RELEASE=v1.0.0
+docker compose -f compose.yaml -f compose.dockerhub.yaml pull
+docker compose -f compose.yaml -f compose.dockerhub.yaml up -d --no-build --pull never --wait
+curl --fail http://127.0.0.1:3000/api/health
+```
+
+Use a new release tag for each update. If the deployment uses Firestore, include `-f compose.firestore.yaml` after `-f compose.dockerhub.yaml` in both Compose commands.
+
 ## Share prebuilt images
 
 On a machine that builds Linux images for the college server's CPU architecture, run these commands from the repository root.
