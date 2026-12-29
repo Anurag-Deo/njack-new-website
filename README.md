@@ -13,20 +13,14 @@ yarn dev
 
 Open [localhost:3000](http://localhost:3000). The dev server forwards `/api/*` to port 4000. Set `API_UPSTREAM` before starting the dev server to use a different backend origin.
 
-## Static Docker image
+## Docker Compose
 
-See [DOCKER.md](DOCKER.md) for GitHub publishing and server deployment.
-
-Build the frontend image from this repository and start both containers on the same Docker network. The named volume persists local backend data.
+From this repository, with `njack-backend` beside it, build and start both services.
 
 ```sh
-docker network create njack
-docker build -t njack-backend ../njack-backend
-docker run -d --name njack-backend --network njack -v njack-data:/app/var njack-backend
-docker build -t njack-frontend .
-docker run --rm --name njack-frontend --network njack -p 8080:80 njack-frontend
+docker compose up -d --build --wait
 ```
 
-Open [localhost:8080](http://localhost:8080). Nginx serves the exported HTML and assets and forwards `/api/*` to `http://njack-backend:4000`. Set `API_UPSTREAM` at container startup to point to another backend origin. The backend is needed at runtime for live content and submissions. `yarn build` exports the site to `out/` without contacting the backend.
+Open [localhost:3000](http://localhost:3000). Use `NJACK_PORT=8080 docker compose up -d --build --wait` in a POSIX shell if the development server already uses port 3000. Nginx serves the static frontend and forwards `/api/*` to the internal backend. The named volume persists local backend data.
 
-Existing report links under `/report/<id>`, Notion links under `/<page-id>`, and the `/nsoc/games` redirect work in the development server and Nginx. For reviewer access and existing Firestore data, use the backend's configuration.
+See [DOCKER.md](DOCKER.md) for campus server setup, Notion configuration, and connecting the existing Firestore project.

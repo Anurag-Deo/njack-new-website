@@ -1,0 +1,47 @@
+name: njack
+
+services:
+  frontend:
+    image: njack-frontend:local
+    build: .
+    ports:
+      - "${NJACK_BIND_ADDRESS:-127.0.0.1}:${NJACK_PORT:-3000}:80"
+    depends_on:
+      njack-backend:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 10s
+
+  njack-backend:
+    image: njack-backend:local
+    build: ../njack-backend
+    env_file:
+      - path: ../njack-backend/.env.example
+      - path: ${NJACK_BACKEND_ENV_FILE:-../njack-backend/.env}
+        required: false
+    environment:
+      PORT: "4000"
+      SQLITE_PATH: /app/var/njack.sqlite
+    volumes:
+      - backend-data:/app/var
+    init: true
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:4000/api/health').then(response => { if (!response.ok) process.exit(1) }).catch(() => process.exit(1))"
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 10s
+
+volumes:
+  backend-data:
+    name: njack-data

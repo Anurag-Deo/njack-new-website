@@ -1,0 +1,11 @@
+services:
+  njack-backend:
+    environment:
+      FIRESTORE_PROJECT_ID: ${FIRESTORE_PROJECT_ID:?Set the existing Firebase project ID}
+      GOOGLE_APPLICATION_CREDENTIALS: /run/secrets/njack-firestore
+    secrets:
+      - njack-firestore
+
+secrets:
+  njack-firestore:
+    file: ${FIRESTORE_CREDENTIALS_FILE:?Set the path to the Firestore service account JSON}
