@@ -11,6 +11,25 @@ curl --fail http://127.0.0.1:3000/api/health
 
 The default bind address is `127.0.0.1:3000`. Point the college server's HTTPS reverse proxy for `njack.iitp.ac.in` at that address. Set `NJACK_PORT` if the host port is already used. If the reverse proxy runs on another host, set `NJACK_BIND_ADDRESS` to the interface address it can reach. These two settings can go in a `.env` file next to `compose.yaml`.
 
+## Share prebuilt images
+
+On a machine that builds Linux images for the college server's CPU architecture, run these commands from the repository root.
+
+```sh
+docker compose build
+docker image save -o ../njack-images.tar njack-frontend:local njack-backend:local
+```
+
+Transfer `njack-images.tar` to the college server and use the matching repository checkout there. From the repository root, with the archive in its parent directory, run:
+
+```sh
+docker image load -i ../njack-images.tar
+docker compose up -d --no-build --pull never --wait
+curl --fail http://127.0.0.1:3000/api/health
+```
+
+Keep backend credentials in the server's private environment file. The archive contains the images and their tags. The matching Compose files configure the services and the data volume.
+
 ## Backend settings
 
 `njack-backend/.env` is optional. Copy `njack-backend/.env.example` to that path to configure the backend, or set `NJACK_BACKEND_ENV_FILE` to an existing server-side env file.

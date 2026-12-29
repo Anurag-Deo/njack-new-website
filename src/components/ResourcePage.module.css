@@ -1,29 +1,32 @@
 .resources {
   --accent: #ff9f69;
   --border: #48413e;
-  --text: #e6dfdb;
-  --muted: #c7bcb6;
-  width: min(92%, 76rem);
+  width: min(92%, 74rem);
   margin: 0 auto;
-  padding: clamp(1.75rem, 5vw, 3.5rem) 0 4rem;
-  color: #fff;
+  padding: clamp(1.75rem, 5vw, 3.5rem) 0;
+  color: white;
 }
 
-.divisionHeader {
+.documentHeader,
+.documents {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 1.5rem;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
 }
 
-.divisionHeader h1 {
-  font-size: clamp(1.6rem, 4vw, 2.6rem);
-  line-height: 1.15;
+.documentHeader {
+  justify-content: space-between;
 }
 
-.sourceLink {
+.documentHeader h1 {
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.sourceLink,
+.documents a {
   padding: 0.6rem 0.8rem;
   border: 1px solid var(--border);
   border-radius: 0.5rem;
@@ -32,156 +35,53 @@
 }
 
 .sourceLink:hover,
-.chapterPager a:hover {
+.documents a:hover,
+.documents a[aria-current='page'] {
   border-color: var(--accent);
-}
-
-.layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(15rem, 19rem);
-  grid-template-areas: 'chapter contents';
-  align-items: start;
-  gap: clamp(1rem, 3vw, 2rem);
-}
-
-.chapter,
-.contents {
-  background: #171717;
-  border: 1px solid var(--border);
-  border-radius: 0.9rem;
-}
-
-.chapter {
-  grid-area: chapter;
-}
-
-.contents {
-  grid-area: contents;
-  position: sticky;
-  top: 6rem;
-  max-height: calc(100dvh - 7rem);
-  overflow: auto;
-}
-
-.progress {
-  display: grid;
-  gap: 0.65rem;
-  padding: 1.25rem 1rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.progress h2 {
-  font-size: 1.25rem;
-}
-
-.progress progress {
-  width: 100%;
-  height: 0.65rem;
-  accent-color: var(--accent);
-  color-scheme: dark;
-}
-
-.progress p,
-.chapterHeader p {
-  color: var(--muted);
-}
-
-.contents ol {
-  list-style: none;
-  padding: 0.5rem 0;
-}
-
-.chapterLink {
-  display: flex;
-  align-items: baseline;
-  gap: 0.7rem;
-  padding: 0.75rem 0.85rem;
-  border-inline-start: 3px solid transparent;
-  color: var(--text);
-  line-height: 1.35;
-  text-decoration: none;
-}
-
-.chapterLink:hover,
-.chapterLink[aria-current='page'] {
   background: #2a211d;
 }
 
-.chapterLink[aria-current='page'] {
-  border-inline-start-color: var(--accent);
-  color: var(--accent);
-  font-weight: 700;
+.resources :is(a, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
 
-.chapterNumber {
-  display: inline-grid;
-  flex: 0 0 1.65rem;
-  height: 1.65rem;
-  place-items: center;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  color: var(--accent);
-  font-size: 0.85rem;
+.viewer,
+.sourceText {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: #171717;
 }
 
-.chapterHeader,
-.chapterBody,
-.chapterFooter {
+.viewer {
+  display: block;
+  width: 100%;
+  height: clamp(25rem, 76vh, 62rem);
+  color-scheme: dark;
+}
+
+.sourceText {
   padding: clamp(1.15rem, 4vw, 2.25rem);
-}
-
-.chapterHeader h2 {
-  margin-top: 0.65rem;
-  font-size: clamp(1.55rem, 4vw, 2.35rem);
-  line-height: 1.2;
-}
-
-.chapterBody {
-  border-block: 1px solid var(--border);
-  color: var(--text);
-  font-size: 1.06rem;
+  color: #e6dfdb;
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
 
-.chapterBody > * + * {
+.sourceText > * + *,
+.sourceText details > :is(p, ul, table) {
   margin-top: 1rem;
 }
 
-.chapterBody h3 {
-  margin-top: 1.6rem;
+.sourceText :is(h2, h3, h4, a, summary) {
   color: var(--accent);
-  line-height: 1.3;
 }
 
-.chapterBody h3:first-child {
-  margin-top: 0;
+.sourceText :is(ul, ol) {
+  padding-left: 1.4rem;
 }
 
-.chapterBody :is(ul, ol) {
-  padding-left: 1.25rem;
-}
-
-.chapterBody li + li {
-  margin-top: 0.45rem;
-}
-
-.chapterBody a,
-.optional summary {
-  color: var(--accent);
-  text-underline-offset: 0.18em;
-}
-
-.optional summary {
+.sourceText summary {
   cursor: pointer;
-}
-
-.optional :is(p, ul) {
-  margin-top: 0.6rem;
-}
-
-.sourceText > * + * {
-  margin-top: 1rem;
 }
 
 .sourceText table {
@@ -200,101 +100,11 @@
 
 .sourceText pre {
   overflow: auto;
-  background: #24201e;
   padding: 0.75rem;
+  background: #24201e;
 }
 
 .sourceText hr {
   border: 0;
   border-top: 1px solid var(--border);
-}
-
-.sourceText summary,
-.sourceGroup summary {
-  cursor: pointer;
-  color: var(--accent);
-}
-
-.sourceGroup {
-  border: 1px solid var(--border);
-  border-radius: 0.5rem;
-  padding: 0.65rem 0.8rem;
-}
-
-.sourceGroup :is(p, ul),
-.sourceText details > :is(p, ul, table) {
-  margin-top: 0.65rem;
-}
-
-.completeButton {
-  padding: 0.7rem 0.9rem;
-  border: 1px solid var(--accent);
-  border-radius: 0.5rem;
-  background: var(--accent);
-  color: #171717;
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.completeButton[aria-pressed='true'] {
-  background: none;
-  color: var(--accent);
-}
-
-.chapterPager {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1rem;
-}
-
-.chapterPager a {
-  flex: 1 1 12rem;
-  padding: 0.75rem;
-  border: 1px solid var(--border);
-  border-radius: 0.5rem;
-  color: var(--text);
-  line-height: 1.35;
-  text-decoration: none;
-}
-
-.chapterPager span {
-  display: block;
-  margin-bottom: 0.25rem;
-  color: var(--accent);
-}
-
-.resources :is(a, button, summary):focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 2px;
-}
-
-.chapterLink:focus-visible {
-  outline-offset: -3px;
-}
-
-.srOnly {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-}
-
-@media (max-width: 760px) {
-  .layout {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: 'contents' 'chapter';
-  }
-
-  .contents {
-    position: static;
-    max-height: none;
-  }
-
-  .contents ol {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
-  }
 }
