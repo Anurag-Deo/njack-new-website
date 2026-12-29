@@ -6,6 +6,7 @@ import dynamic from 'next/dynamic';
 import 'prismjs/themes/prism-tomorrow.css';
 import Image from 'next/image';
 import Link from 'next/link';
+import { notionPageUrl } from '@/lib/notion';
 
 const Code = dynamic(() =>
   import('react-notion-x/build/third-party/code').then(async (m) => {
@@ -109,6 +110,7 @@ export const NotionPage = ({ recordMap, rootPageId }) => {
         fullPage={true}
         darkMode={false}
         rootPageId={rootPageId}
+        mapPageUrl={notionPageUrl}
         components={{
           Code,
           Collection,

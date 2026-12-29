@@ -129,7 +129,7 @@ const CoordSection = ({ coordArr, subCoordArr }) => {
                 <CoordCard
                   key={member.coordName}
                   coordName={member.coordName}
-                  coordImage={'https://drive.google.com/uc?export=view&id=' + member.coordImage}
+                  coordImage={member.coordImage}
                   coordCommittee={member.coordCommittee}
                   coordLinkedIn={member.coordLinkedIn}
                   coordGitHub={member.coordGitHub}
@@ -161,7 +161,7 @@ const CoordSection = ({ coordArr, subCoordArr }) => {
               <CoordCard
                 key={member.coordName}
                 coordName={member.coordName}
-                coordImage={'https://drive.google.com/uc?export=view&id=' + member.coordImage}
+                coordImage={member.coordImage}
                 coordCommittee={member.coordCommittee}
                 coordLinkedIn={member.coordLinkedIn}
                 coordGitHub={member.coordGitHub}

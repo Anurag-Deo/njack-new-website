@@ -4,9 +4,9 @@ import { Header, Footer } from '@/components';
 import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useRouter } from 'next/router';
 import 'react-notion-x/src/styles.css';
-import { useEffect } from 'react';
+import Loader from '@/components/Loader';
+import { notionPageUrl, useNotionPage } from '@/lib/notion';
 
 const Code = dynamic(() => import('react-notion-x/build/third-party/code').then((m) => m.Code));
 const Collection = dynamic(() =>
@@ -22,14 +22,12 @@ const Modal = dynamic(() => import('react-notion-x/build/third-party/modal').the
   ssr: false
 });
 
-export default function Layout({ pageData, pageLink }) {
-  const router = useRouter();
-  useEffect(() => {
-    if (router.pathname !== pageLink) router.replace('/');
-  }, []);
-  const NotionRenderer = dynamic(() => import('react-notion-x').then((mod) => mod.NotionRenderer), {
-    ssr: false
-  });
+const NotionRenderer = dynamic(() => import('react-notion-x').then((mod) => mod.NotionRenderer), {
+  ssr: false
+});
+
+export default function ResourcePage({ pageId }) {
+  const { data: pageData, error } = useNotionPage(pageId);
   return (
     <>
       <Header selected={'Resources'} />
@@ -93,6 +91,7 @@ export default function Layout({ pageData, pageLink }) {
             recordMap={pageData}
             fullPage={true}
             darkMode={false}
+            mapPageUrl={notionPageUrl}
             components={{
               Code,
               Collection,
@@ -103,7 +102,11 @@ export default function Layout({ pageData, pageLink }) {
               nextLink: Link
             }}
           />
-        ) : null}
+        ) : error ? (
+          <p role="alert">{error}</p>
+        ) : (
+          <Loader />
+        )}
       </div>
       <Footer />
     </>

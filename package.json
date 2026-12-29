@@ -4,20 +4,13 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "next build && next export",
     "lint": "next lint",
     "format": "prettier --write './**/*.{js,jsx,ts,tsx,css,md,json}' --config ./.prettierrc"
   },
   "dependencies": {
-    "@notionhq/client": "^2.2.6",
-    "bcrypt": "^5.1.1",
-    "bcryptjs": "^2.4.3",
-    "cors": "^2.8.5",
-    "firebase": "^10.12.3",
     "framer-motion": "^10.12.16",
     "next": "13.2.4",
-    "notion-client": "^6.16.0",
     "notion-utils": "^6.16.0",
     "pigeon-maps": "^0.21.3",
     "react": "18.2.0",

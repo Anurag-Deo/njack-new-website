@@ -1,25 +1,10 @@
 import { useEffect, useState } from 'react';
-import { initializeApp } from 'firebase/app';
-import { getFirestore, collection, getDocs, query, orderBy, where } from 'firebase/firestore/lite';
 import styles from '../../styles/view-submissions.module.css';
 import { Header, Footer } from '@/components';
 import Head from 'next/head';
 import Background from '@/components/Background';
 import Loader from '@/components/Loader';
-// Firebase configuration
-const firebaseConfig = {
-  apiKey: 'AIzaSyCfM3WcfsTVz0-FtIEoos6mb6dHJCLTgtw',
-  authDomain: 'njack-cheating-report.firebaseapp.com',
-  projectId: 'njack-cheating-report',
-  storageBucket: 'njack-cheating-report.appspot.com',
-  messagingSenderId: '89908767469',
-  appId: '1:89908767469:web:55a3ff44cb4bc77106bae4',
-  measurementId: 'G-GWF6RPN75H'
-};
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const db = getFirestore(app);
+import { api } from '@/lib/api';
 
 export default function ViewSubmissions() {
   const [submissions, setSubmissions] = useState([]);
@@ -30,13 +15,19 @@ export default function ViewSubmissions() {
   const [sortBy, setSortBy] = useState('timestamp');
   const [sortDirection, setSortDirection] = useState('desc');
   const [searchTerm, setSearchTerm] = useState('');
-  const [isAdmin, setIsAdmin] = useState(false);
-  const [password, setPassword] = useState('');
   const [selectedSubmission, setSelectedSubmission] = useState(null);
 
-  // Fetch submissions if authenticated
   useEffect(() => {
-    fetchSubmissions();
+    const controller = new AbortController();
+    api('hackmatrix', { signal: controller.signal })
+      .then(setSubmissions)
+      .catch((error) => {
+        if (!controller.signal.aborted) setError(error.message);
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setLoading(false);
+      });
+    return () => controller.abort();
   }, []);
 
   // Filtering and sorting effect
@@ -83,29 +74,6 @@ export default function ViewSubmissions() {
       setFilteredSubmissions(filtered);
     }
   }, [submissions, selectedTrack, sortBy, sortDirection, searchTerm]);
-
-  // Fetch submissions from Firestore
-  const fetchSubmissions = async () => {
-    try {
-      setLoading(true);
-      const submissionsRef = collection(db, 'hackmatrix_submissions');
-      const q = query(submissionsRef, orderBy('timestamp', 'desc'));
-      const submissionsSnapshot = await getDocs(q);
-      
-      const submissionsList = submissionsSnapshot.docs.map(doc => ({
-        id: doc.id,
-        ...doc.data()
-      }));
-      
-      setSubmissions(submissionsList);
-      setFilteredSubmissions(submissionsList);
-      setLoading(false);
-    } catch (err) {
-      console.error('Error fetching submissions:', err);
-      setError('Failed to load submissions. Please try again later.');
-      setLoading(false);
-    }
-  };
 
   // Handle viewing a submission in detail
   const viewSubmission = (submission) => {
