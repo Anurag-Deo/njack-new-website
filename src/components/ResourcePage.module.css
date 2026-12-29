@@ -1,0 +1,82 @@
+.resources {
+  width: min(90%, 64rem);
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4rem) 0 2rem;
+  color: white;
+}
+
+.resources h1 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  line-height: 1.15;
+}
+
+.roadmap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: clamp(1.25rem, 4vw, 2rem);
+  background: #1b1b1b;
+  border: 1px solid #545454;
+  border-radius: 1rem;
+}
+
+.roadmap h2 {
+  margin-bottom: 0.5rem;
+}
+
+.roadmap p,
+.phases p {
+  color: #e0e0e0;
+  line-height: 1.5;
+}
+
+.roadmapLink {
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  background: #ff845f;
+  color: #161616;
+  font-weight: 700;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.roadmapLink:hover {
+  background: #ffa68c;
+}
+
+.roadmapLink:focus-visible,
+.phases a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}
+
+.path {
+  margin-top: 2rem;
+}
+
+.phases {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1rem 2rem;
+  margin-top: 1rem;
+  padding-left: 1.25rem;
+}
+
+.phases li::marker,
+.phases a {
+  color: #ffa68c;
+}
+
+.phases h3 {
+  margin-bottom: 0.35rem;
+  font-size: 1.05rem;
+}
+
+.status {
+  width: min(90%, 64rem);
+  margin: 0 auto 2rem;
+  color: #e0e0e0;
+}

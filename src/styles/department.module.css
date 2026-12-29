@@ -91,6 +91,27 @@
   width: 90vw;
 }
 
+.resourcesLink {
+  max-width: 90vw;
+  margin-bottom: 2rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ff845f;
+  border-radius: 0.5rem;
+  color: #ffa68c;
+  text-align: center;
+  text-decoration: none;
+}
+
+.resourcesLink:hover {
+  background: #ff845f;
+  color: #161616;
+}
+
+.resourcesLink:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 4px;
+}
+
 .cardSection {
   align-items: center;
   display: flex;

@@ -4,6 +4,7 @@ import { EventCard, CoordCard, Footer, Header } from '@/components';
 import { motion } from 'framer-motion';
 import DisplayLottie from '@/components/Lottie';
 import Head from 'next/head';
+import Link from 'next/link';
 import Background from '@/components/Background';
 import { useRouter } from 'next/router';
 
@@ -32,6 +33,11 @@ export default function Layout({
         <div className={styles.aboutDept}>
           <DeptTitle deptName={deptName} deptCoordName={deptCoordName} deptImage={deptImage} />
           <DeptDescription deptDesc={deptDesc} />
+          {pageLink && (
+            <Link className={styles.resourcesLink} href={pageLink.replace('/departments/', '/resources/')}>
+              Explore {deptName} resources
+            </Link>
+          )}
         </div>
         <EventCards events={events} />
         <CoordSection coordArr={coordArr} subCoordArr={subCoordArr} />
