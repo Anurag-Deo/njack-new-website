@@ -1,5 +1,8 @@
 import ResourcePage from '@/components/ResourcePage';
 
+const roadmapDoc =
+  'https://docs.google.com/document/d/1SY5kqo0OaRjAICc_W0-xRf5EB2pFOmA984OldvHvyJQ';
+
 export default function DevOS() {
   return (
     <ResourcePage
@@ -8,8 +11,9 @@ export default function DevOS() {
       roadmap={{
         title: 'Dev & OS Roadmaps',
         description: 'NJACK’s 2026 roadmaps for development and open source.',
-        href: 'https://docs.google.com/document/d/1SY5kqo0OaRjAICc_W0-xRf5EB2pFOmA984OldvHvyJQ/edit?tab=t.0',
-        label: 'Open in Google Docs'
+        href: `${roadmapDoc}/edit?tab=t.0`,
+        label: 'Open in Google Docs',
+        embed: `${roadmapDoc}/preview`
       }}
     />
   );
