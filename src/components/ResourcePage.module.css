@@ -180,6 +180,52 @@
   margin-top: 0.6rem;
 }
 
+.sourceText > * + * {
+  margin-top: 1rem;
+}
+
+.sourceText table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.sourceText :is(th, td) {
+  padding: 0.55rem;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.sourceText pre {
+  overflow: auto;
+  background: #24201e;
+  padding: 0.75rem;
+}
+
+.sourceText hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+}
+
+.sourceText summary,
+.sourceGroup summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.sourceGroup {
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 0.65rem 0.8rem;
+}
+
+.sourceGroup :is(p, ul),
+.sourceText details > :is(p, ul, table) {
+  margin-top: 0.65rem;
+}
+
 .completeButton {
   padding: 0.7rem 0.9rem;
   border: 1px solid var(--accent);

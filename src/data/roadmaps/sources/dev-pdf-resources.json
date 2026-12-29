@@ -1,0 +1,1502 @@
+{
+  "app": [
+    {
+      "title": "Phase 0 — Setup and the language (Weeks 1–4)",
+      "goal": "get your tools working and get comfortable in one language before you touch the app framework.",
+      "links": [
+        {
+          "label": "Install Flutter on Windows",
+          "href": "https://youtu.be/mMeQhLGD-og?si=9MpsKr-ahBxyzRrF"
+        },
+        {
+          "label": "Install Flutter on macOS",
+          "href": "https://youtu.be/kLpFZm_3Epk?si=zlRsQMoRemHlBOK8"
+        },
+        {
+          "label": "Set up Flutter in VS Code (Windows)",
+          "href": "https://youtu.be/nOyyUZhKpM8?si=GHEn6W_vwZwWFyLp"
+        },
+        {
+          "label": "Set up Flutter in VS Code (macOS)",
+          "href": "https://youtu.be/343PpFsTDvM?si=EVfuyyYExS2uo9xE"
+        },
+        {
+          "label": "Run Flutter on a real device",
+          "href": "https://youtu.be/v01ISnOIbL8?si=hbR_VWjsDgP6vP8d"
+        },
+        {
+          "label": "Dart crash course (playlist)",
+          "href": "https://youtube.com/playlist?list=PL6yRaaP0WPkVLSOchfoIA0ZXySz4eSYV2&si=r6YZqahQQznlTYpf"
+        },
+        {
+          "label": "Dart programming tutorial",
+          "href": "https://youtu.be/Ej_Pcr4uC2Q"
+        },
+        {
+          "label": "JavaScript full course",
+          "href": "https://youtu.be/jS4aFq5-91M?si=QB6hFWywhE6uzTOl"
+        },
+        {
+          "label": "TypeScript full course",
+          "href": "https://youtu.be/30LWjhZzg50?si=Zj8AlbYmohqr4qcw"
+        },
+        {
+          "label": "React basics (you’ll need React before React Native)",
+          "href": "https://www.youtube.com/watch?v=RGKi6LSPDLU"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=ZSBvgVuiz8s"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=-mJFZp84TIY"
+        },
+        {
+          "label": "React Native — getting started (official)",
+          "href": "https://reactnative.dev/docs/getting-started"
+        },
+        {
+          "label": "Native vs cross-platform (choosing a framework)",
+          "href": "https://youtu.be/VPvVD8t02U8"
+        },
+        {
+          "label": "Object-oriented programming concepts (article)",
+          "href": "https://www.freecodecamp.org/news/object-oriented-programming-concepts/"
+        },
+        {
+          "label": "VS Code basics (official)",
+          "href": "https://code.visualstudio.com/docs/introvideos/basics"
+        },
+        {
+          "label": "Install Git on Windows",
+          "href": "https://youtu.be/JgOs70Y7jew?si=TGO3lZ5JghpKPpCJ"
+        },
+        {
+          "label": "Install Git on macOS",
+          "href": "https://youtu.be/ZnUMSNP1Dzk?si=AU0xned8EprFIt84"
+        },
+        {
+          "label": "Git & GitHub crash course",
+          "href": "https://youtu.be/RGOj5yH7evk"
+        },
+        {
+          "label": "Flutter",
+          "href": "https://docs.flutter.dev/"
+        },
+        {
+          "label": "React Native",
+          "href": "https://reactnative.dev/"
+        },
+        {
+          "label": "Expo",
+          "href": "https://docs.expo.dev/"
+        }
+      ]
+    },
+    {
+      "title": "Phase 1 — The framework and your first real UI (Weeks 5–9)",
+      "goal": "learn how the framework draws the screen, and build a multi-screen app that looks like an app.",
+      "links": [
+        {
+          "label": "Intro to Flutter architecture",
+          "href": "https://youtu.be/fSn9xK7YCvY?si=shyNs1f-Har-3AUy"
+        },
+        {
+          "label": "Professional project folder structure",
+          "href": "https://www.youtube.com/watch?v=QDhaK7L09qI&list=PL5jb9EteFAOCFax4-wE9vsYHliEYZXn4i"
+        },
+        {
+          "label": "Flutter Widgets 101",
+          "href": "https://www.youtube.com/watch?v=wE7khGHVkYY&list=PL-B0-NEYQT8dMVGTVYKv0sv_NOg--wtx1"
+        },
+        {
+          "label": "Widget of the Day (short, watch a few)",
+          "href": "https://www.youtube.com/watch?v=X47zIAGIJNE&list=PLlvRDpXh1Se5LTJZDrUF9h1_1AT4Raxjd"
+        },
+        {
+          "label": "Stateless vs Stateful widgets",
+          "href": "https://www.youtube.com/watch?v=h46lrbg8qUg"
+        },
+        {
+          "label": "React Native tutorials (full playlist)",
+          "href": "https://www.youtube.com/watch?v=hzzCveeczSQ&list=PLC3y8-rFHvwhiQJD1di4eRVN30WWCXkg1"
+        },
+        {
+          "label": "React Native intro and Expo setup",
+          "href": "https://www.youtube.com/watch?v=J2j1yk-34OY&list=PL4cUxeGkcC9hNTz3sxqGTfxAwU-DIHJd2"
+        },
+        {
+          "label": "React Native architecture",
+          "href": "https://www.youtube.com/watch?v=dwFig4LwDhI"
+        },
+        {
+          "label": "React components",
+          "href": "https://www.youtube.com/watch?v=-d3ti_YW-OM"
+        },
+        {
+          "label": "React hooks (useState, useEffect, and friends)",
+          "href": "https://www.youtube.com/watch?v=cF2lQ_gZeA8&list=PLC3y8-rFHvwisvxhZ135pogtX7_Oe3Q3A"
+        },
+        {
+          "label": "React hooks in one hour",
+          "href": "https://www.youtube.com/watch?v=xfKYYRE6-TQ"
+        },
+        {
+          "label": "React Native core components & APIs (official)",
+          "href": "https://reactnative.dev/docs/components-and-apis"
+        },
+        {
+          "label": "UI/UX design basics for apps",
+          "href": "https://youtu.be/FTFaQWZBqQ8"
+        },
+        {
+          "label": "App UI and navigation basics",
+          "href": "https://youtu.be/C3yV7E_6Rr8"
+        },
+        {
+          "label": "Apply a custom font",
+          "href": "https://youtu.be/qI_7znKKlhA?si=ZXvJrV5IW_SPLTOd"
+        },
+        {
+          "label": "React Native styling",
+          "href": "https://www.youtube.com/watch?v=QyinH1aqbs8&list=PL0CFwZ06NyfKR1x7aYBXBwplNMwa2CMFX"
+        },
+        {
+          "label": "The layout system (Flexbox)",
+          "href": "https://www.youtube.com/watch?v=OnNFB7YBdMA"
+        },
+        {
+          "label": "Text input",
+          "href": "https://www.youtube.com/watch?v=PwK-3LDUwgA"
+        },
+        {
+          "label": "Bottom navigation bar",
+          "href": "https://www.youtube.com/watch?v=t0vT8312sSU&list=PLWhSmdyhZUVTqINFLgiUntaEMjI-F0Oul"
+        },
+        {
+          "label": "go_router tutorial",
+          "href": "https://www.youtube.com/watch?v=AKJ-k5yAXxE&list=PLCaS22Sjc8YTQCxP0of90oatXiAei6vTT"
+        },
+        {
+          "label": "Expo Router (file-based routing)",
+          "href": "https://www.youtube.com/watch?v=Yh6Qlg2CYwQ&list=PLsXDmrmFV_AT17JDf-otXSNE_eH7s0uDD"
+        },
+        {
+          "label": "React Navigation",
+          "href": "https://www.youtube.com/watch?v=atwMj2U24Nw&list=PLmYpsBwAUuM6-Ot_t9G6BwcOHCtemWzQ1"
+        },
+        {
+          "label": "Material Design guidelines",
+          "href": "https://m3.material.io/"
+        },
+        {
+          "label": "Mobbin (real app screens)",
+          "href": "https://mobbin.com/discover/apps/ios/latest"
+        },
+        {
+          "label": "part 1",
+          "href": "https://dribbble.com/"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.behance.net/"
+        }
+      ]
+    },
+    {
+      "title": "Phase 2 — State, data, and talking to the internet (Weeks 10–14)",
+      "goal": "make your app remember things and fetch real data from the web.",
+      "links": [
+        {
+          "label": "Async / await (Flutter in Focus)",
+          "href": "https://www.youtube.com/watch?v=SmTCmDMi4BY"
+        },
+        {
+          "label": "Dart streams",
+          "href": "https://youtu.be/nQBpOIHE4eE?si=cwbXdKTPDVegcfMj"
+        },
+        {
+          "label": "Generator functions",
+          "href": "https://youtu.be/TF-TBsgIErY?si=bHpQsLGF38IMAbTg"
+        },
+        {
+          "label": "Isolates and the event loop",
+          "href": "https://youtu.be/vl_AaCgudcY?si=9IXDzH31vTJFP_mv"
+        },
+        {
+          "label": "Flutter state management (playlist)",
+          "href": "https://www.youtube.com/watch?v=uXmOKTPsxOk&list=PL6yRaaP0WPkUf-ff1OX99DVSL1cynLHxO"
+        },
+        {
+          "label": "Flutter state management (official intro)",
+          "href": "https://docs.flutter.dev/development/data-and-backend/state-mgmt/intro"
+        },
+        {
+          "label": "GetX tutorial",
+          "href": "https://www.youtube.com/watch?v=wtHBsvj2QKA&list=PLCaS22Sjc8YR32XmudgmVqs49t-eKKr9t"
+        },
+        {
+          "label": "GetX route management",
+          "href": "https://www.youtube.com/watch?v=5YH3qvrpoPQ&list=PLgGlvOHs_ZdDNL0i-MzvC6C2Ks-l-coQx"
+        },
+        {
+          "label": "React state management",
+          "href": "https://www.youtube.com/watch?v=KCr-UNsM3vA"
+        },
+        {
+          "label": "Global state management (playlist)",
+          "href": "https://www.youtube.com/watch?v=p42XrAwUsm0&list=PLxnSeqQVewBPKm1b6lXlxO007EBzMvkxy"
+        },
+        {
+          "label": "Walkthrough 1",
+          "href": "https://youtu.be/35lXWvCuM8o"
+        },
+        {
+          "label": "walkthrough 2",
+          "href": "https://youtu.be/5C4Z7sA0qwM"
+        },
+        {
+          "label": "walkthrough 3",
+          "href": "https://youtu.be/9ylj9NR0Lcg"
+        },
+        {
+          "label": "What are APIs",
+          "href": "https://youtu.be/bxuYDT-BWaI?si=Xuh1i-iYRdAAdIUW"
+        },
+        {
+          "label": "REST and RESTful APIs explained",
+          "href": "https://youtu.be/qQZxI5jAbQQ?si=Ibj1F6oX8gOrB6yM"
+        },
+        {
+          "label": "Flutter API call",
+          "href": "https://youtu.be/ExPFnu8Dm40?si=UFtTHGxzpVDgoOBx"
+        },
+        {
+          "label": "Flutter HTTP POST",
+          "href": "https://youtu.be/LT-Ku-zoTF0?si=4tyh9dZCJ0MXuYKw"
+        },
+        {
+          "label": "Catch exceptions properly",
+          "href": "https://youtu.be/noNs58-CmSE?si=Lfahc0dGjo1T0RCj"
+        },
+        {
+          "label": "Using packages",
+          "href": "https://www.youtube.com/watch?v=WdXcJdhWcEY"
+        },
+        {
+          "label": "External packages",
+          "href": "https://www.youtube.com/watch?v=pgLzHlvYbdc"
+        },
+        {
+          "label": "Data handling and networking (playlist)",
+          "href": "https://www.youtube.com/watch?v=VMNEV9Bx90Q&list=PLOWOHgzsvIjuUW2daI5zP6Y2BEuZIfpO6"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=rWfhwW9forg"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=Tj4jfyk_f08"
+        },
+        {
+          "label": "SQLite on-device database",
+          "href": "https://www.youtube.com/watch?v=EkEOi8T7yVw&list=PLAJklozSk6qce-wk4pK_exZhYT3IqdDWT"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=bttOjT0jfzs&list=PLG02JlJZbKbsrFy-sKyz0PJBkWCajj1i9"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=a94FOvaBomQ&list=PLC3y8-rFHvwiPmFbtzEWjESkqBVDbdgGu"
+        }
+      ]
+    },
+    {
+      "title": "Phase 3 — A backend, real accounts, and full-stack (Weeks 15–20)",
+      "goal": "connect your app to a backend so multiple people can use it, log in, and share data.",
+      "links": [
+        {
+          "label": "Firebase x Flutter tutorial",
+          "href": "https://www.youtube.com/watch?v=hy0NtR0NW4Q&list=PLlvRDpXh1Se4wZWOWs8yapI8AS_fwDHzf"
+        },
+        {
+          "label": "Flutter + Firebase (playlist)",
+          "href": "https://www.youtube.com/watch?v=kwqb-6QyYt8&list=PLjVLYmrlmjGeA6_i1WOallrMbTzZtBcp8"
+        },
+        {
+          "label": "Cloud Firestore",
+          "href": "https://www.youtube.com/watch?v=v_hR4K4auoQ&list=PLl-K7zZEsYLluG5MCVEzXAQ7ACZBCuZgZ"
+        },
+        {
+          "label": "Firebase codelab (official)",
+          "href": "https://firebase.google.com/codelabs/firebase-get-to-know-flutter"
+        },
+        {
+          "label": "React Native + Node.js and Express",
+          "href": "https://www.youtube.com/watch?v=2TP0WXbiCms&list=PLB97yPrFwo5hZGcsD7Ac9rNPidDWjp79A"
+        },
+        {
+          "label": "React Native + Node.js and MongoDB",
+          "href": "https://www.youtube.com/watch?v=wnJh7iMrCLA&list=PLS3Cbnye46msryIoZjQ5AQ57nxENwnJfl"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=3-2fPBOF6KE&list=PLgjw1dR712joAlRdIc6BMNhX6_hrsL7kE"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=wrSS9Tz2zqg&list=PLnXIisZNVK8KYoKjxSBwR-DQNpsVWdkGf"
+        },
+        {
+          "label": "part 3",
+          "href": "https://www.youtube.com/watch?v=wCgQjXI1Q0w&list=PLmEKHA8iFrmBCo1Guf3xbM1af5p5Ja-fy"
+        },
+        {
+          "label": "Backend integration / REST APIs",
+          "href": "https://www.youtube.com/watch?v=NuKQk7nbk0k"
+        },
+        {
+          "label": "Backend integration walkthrough",
+          "href": "https://youtu.be/-MTSQjw5DrM"
+        },
+        {
+          "label": "Full backend course (playlist)",
+          "href": "https://youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ"
+        },
+        {
+          "label": "Auth with JWT",
+          "href": "https://www.youtube.com/watch?v=9vydY9SDtAo"
+        },
+        {
+          "label": "JWT authentication explained",
+          "href": "https://www.youtube.com/watch?v=QMUii9fSKfQ"
+        },
+        {
+          "label": "Expo authentication (playlist)",
+          "href": "https://www.youtube.com/watch?v=AE7dKIKMJy4&list=PL5S4mPUpp4OsrbRTx21k34aACOgpqQGlx"
+        },
+        {
+          "label": "Auth with Expo Router",
+          "href": "https://www.youtube.com/watch?v=JUU_XzdbzN0"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=PRGHWgTydyQ"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=wVNPmxntwKQ"
+        }
+      ]
+    },
+    {
+      "title": "Phase 4 — Polish: UI libraries, animation, and the device (Weeks 21–26)",
+      "goal": "turn a working app into one that feels good to use.",
+      "links": [
+        {
+          "label": "React Native Paper (Material UI)",
+          "href": "https://www.youtube.com/watch?v=BHEPVdfBAqE&list=PLC3y8-rFHvwh-K9mDlrrcDywl7CeVL2rO"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=RPa3_AD1_Vs&t=241s"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=HFr4h7WD6Hc"
+        },
+        {
+          "label": "part 3",
+          "href": "https://www.youtube.com/watch?v=cjSpnReY3Xw"
+        },
+        {
+          "label": "Games / animation from scratch (playlist)",
+          "href": "https://www.youtube.com/watch?v=RToIapK2Cj8&list=PLlvRDpXh1Se6kipeBLiF1xByAEmxYie6J"
+        },
+        {
+          "label": "React Native animations",
+          "href": "https://www.youtube.com/watch?v=P_gYeiFipsk&list=PLQocKVqyqZDSCyzTX6QYZ5k5GBv4_TvAX"
+        },
+        {
+          "label": "Reanimated (playlist 1)",
+          "href": "https://www.youtube.com/watch?v=yz9E10Dq8Bg&list=PLjHsmVtnAr9TWoMAh-3QMiP7bPUqPFuFZ"
+        },
+        {
+          "label": "Reanimated (playlist 2)",
+          "href": "https://www.youtube.com/watch?v=bP72HF-G4aQ&list=PLa8FwZMg8BGs2qM_NT7xyELP1wlmGpfP5"
+        },
+        {
+          "label": "Reanimated (playlist 3)",
+          "href": "https://www.youtube.com/watch?v=p7IHoRWrf7g&list=PL6eZs_5hs8O3OfvwxqisT-V_54Wsi1fg"
+        },
+        {
+          "label": "Media and device APIs",
+          "href": "https://www.youtube.com/watch?v=-hQvVuud3J0"
+        },
+        {
+          "label": "Device APIs (playlist)",
+          "href": "https://www.youtube.com/watch?v=VMNEV9Bx90Q&list=PLOWOHgzsvIjuUW2daI5zP6Y2BEuZIfpO6"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=PjmAVh4Syvk"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=0iqq69KK2RQ"
+        },
+        {
+          "label": "App permissions",
+          "href": "https://www.youtube.com/watch?v=UvF3dY488pU"
+        },
+        {
+          "label": "Notifications (playlist)",
+          "href": "https://www.youtube.com/watch?v=BCCjGtKtBjE&list=PLmYpsBwAUuM78l9v26jOHbOskeUU-Kf0o"
+        },
+        {
+          "label": "Push notifications",
+          "href": "https://www.youtube.com/watch?v=ma0UYQ_VpMw"
+        },
+        {
+          "label": "Accessibility basics",
+          "href": "https://www.youtube.com/watch?v=TQ-jwn9jHRE"
+        },
+        {
+          "label": "Accessibility (playlist)",
+          "href": "https://www.youtube.com/watch?v=GRV1kucMqIo&list=PLWz5rJ2EKKc8OENfLdh3zM5T6IRdlVYKj"
+        },
+        {
+          "label": "Accessibility deep dive",
+          "href": "https://www.youtube.com/watch?v=EI3xzxeBaxs"
+        }
+      ]
+    },
+    {
+      "title": "Phase 5 — Ship it: testing, debugging, building, publishing (Weeks 27–32)",
+      "goal": "get your app off your laptop and into an app store, with the confidence that it works.",
+      "links": [
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=4K_mgJi7AxU"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=9jSjhsI8M2o"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=7dTTFW7yACQ&list=PL4cUxeGkcC9gm4_-5UsNmLqMosM-dzuvQ"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=xntMzZ5S1N0&list=PL8p2I9GklV47ZpFC9sNHTXwJRgwwzdkNG"
+        },
+        {
+          "label": "Testing a component",
+          "href": "https://www.youtube.com/watch?v=AoQ8jzDV5oI"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=YTT346cHcVg"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=Fzvi7bX768M"
+        },
+        {
+          "label": "Flutter testing (official docs)",
+          "href": "https://docs.flutter.dev/testing"
+        },
+        {
+          "label": "part 1",
+          "href": "https://youtu.be/0AcsQZ3kp4U"
+        },
+        {
+          "label": "part 2",
+          "href": "https://youtu.be/eB0nUzAI7M8"
+        },
+        {
+          "label": "EAS Build (playlist)",
+          "href": "https://www.youtube.com/watch?v=uQCE9zl3dXU&list=PLsXDmrmFV_AS14tZCBin6m9NIS_VCUKe2"
+        },
+        {
+          "label": "EAS Build walkthrough",
+          "href": "https://www.youtube.com/watch?v=cs-zgHjt5RQ"
+        },
+        {
+          "label": "Publishing to the stores (playlist)",
+          "href": "https://www.youtube.com/watch?v=7DQbbTQpUjQ&list=PLk8gdrb2DmCjsRsDIwMBJdf350qKMiJ8R"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=qzTZt6mYFF4"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=x0d8Jx3HvdI"
+        },
+        {
+          "label": "part 1",
+          "href": "https://youtu.be/qSB8wS-G0lM"
+        },
+        {
+          "label": "part 2",
+          "href": "https://youtu.be/qTCvfohbQXg"
+        },
+        {
+          "label": "Apple App Store submission (official)",
+          "href": "https://developer.apple.com/ios/submit/"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=YLtlz88zrLg"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=OJ2u9tQCpr4"
+        },
+        {
+          "label": "part 3",
+          "href": "https://www.youtube.com/watch?v=R8_veQiYBjI"
+        },
+        {
+          "label": "CI/CD (playlist)",
+          "href": "https://www.youtube.com/watch?v=67fvIzYqD_I&list=PLdsu0umqbb8PQC4AhdbC97DtyZ9eI1qKG"
+        }
+      ]
+    },
+    {
+      "title": "Phase 6 — Scale and specialize (ongoing, learn on demand)",
+      "goal": "go deep on the things a real, growing app needs — but only when a project actually needs them. This phase is different. Do not sit down and learn all of it in order. These are the topics you reach for when a specific app forces you to, and trying to learn them before you have a reason will not stick. A senior developer is not someone who has watched every video below; it is someone who knows these exist and can learn the right one in a day when the moment comes.",
+      "links": [
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=3UQFgspR0iY&list=PL1aIUnd4YHM0Noyx4LR98hgoXZMAO69ie"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=QhSXNY8sy_0"
+        },
+        {
+          "label": "Native modules",
+          "href": "https://www.youtube.com/watch?v=S-GCD6zF890"
+        },
+        {
+          "label": "Performance optimization",
+          "href": "https://www.youtube.com/watch?v=DXhcbMvNX04"
+        },
+        {
+          "label": "Performance monitoring (playlist)",
+          "href": "https://www.youtube.com/watch?v=e795qqD5iMw&list=PLOwEowqdeNMobjY0BDazIpZwwwuNqn62_"
+        },
+        {
+          "label": "Security",
+          "href": "https://www.youtube.com/watch?v=-fj-6WnjsG4"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=NYYd-f3S5kI&list=PLOWOHgzsvIju21ZHBdSvIPHzPpMsw6nQi"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=8iZpH7O6zXo&list=PLl-K7zZEsYLkV1DCmC8Vj9Wl9hjVI2AJm"
+        },
+        {
+          "label": "part 3",
+          "href": "https://www.youtube.com/watch?v=0aaIvfQhLIk&list=PLlydFsFRbxJ2DSor4YNjwjE6L7-ePrf7a"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=lezx-RpfmIQ"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=DCZKohUHqy0"
+        },
+        {
+          "label": "Web and cross-platform",
+          "href": "https://www.youtube.com/watch?v=K_eAkRJZNAY&list=PLDn5_2K0bUmePOhs7TVTpn6_pLCtodBe3"
+        },
+        {
+          "label": "Advanced Expo",
+          "href": "https://www.youtube.com/watch?v=XgWENEf3oFw&list=PLC3y8-rFHvwgVmqbtQkPDxkvDf6w5_eGA"
+        },
+        {
+          "label": "part 1",
+          "href": "https://www.youtube.com/watch?v=OWi31QoHqNk&list=PLIJrr73KDmRyQVT__uFZvaVfWPdfyMFHC"
+        },
+        {
+          "label": "part 2",
+          "href": "https://www.youtube.com/watch?v=Kr4VxMbF3LY"
+        },
+        {
+          "label": "dev.to (articles)",
+          "href": "https://dev.to/"
+        },
+        {
+          "label": "Flutter Dev (YouTube)",
+          "href": "https://www.youtube.com/c/flutterdev"
+        },
+        {
+          "label": "React Native (YouTube)",
+          "href": "https://www.youtube.com/@reactnative"
+        },
+        {
+          "label": "r/FlutterDev (Reddit)",
+          "href": "https://www.reddit.com/r/FlutterDev/"
+        }
+      ]
+    }
+  ],
+  "xr": [
+    {
+      "title": "Phase 0 — Understand the XR world (Week 1)",
+      "goal": "get a clear mental map of AR, VR, MR, and XR before you touch an engine.",
+      "links": [
+        {
+          "label": "Definition of XR",
+          "href": "https://www.youtube.com/watch?v=O6KWWLnoFfI&t=22s"
+        },
+        {
+          "label": "Reality-Virtuality (Milgram) continuum",
+          "href": "https://www.youtube.com/watch?v=V4qxfFPgqdc"
+        },
+        {
+          "label": "Reality-Virtuality continuum, again",
+          "href": "https://www.youtube.com/watch?v=divLZ7PY3Po"
+        },
+        {
+          "label": "Virtual Reality explained",
+          "href": "https://www.youtube.com/watch?v=NOKJDCqvvMk"
+        },
+        {
+          "label": "Augmented Reality explained",
+          "href": "https://youtu.be/h3rKvsFTfPA?si=LmnwkBTWA9wdTDbm"
+        },
+        {
+          "label": "XR vs AR vs VR vs MR",
+          "href": "https://www.youtube.com/watch?v=v-S5ujHqutM&t=110s"
+        },
+        {
+          "label": "Spatial computing explained",
+          "href": "https://www.youtube.com/watch?v=w5qeK3r5HGU"
+        },
+        {
+          "label": "Introduction to XR development",
+          "href": "https://www.youtube.com/watch?v=L5nOk5gQvCo"
+        },
+        {
+          "label": "XR ecosystem overview",
+          "href": "https://www.youtube.com/watch?v=EWMw4RZyxGY"
+        },
+        {
+          "label": "Beginner guide to XR",
+          "href": "https://www.youtube.com/watch?v=BD0B7AmloyA"
+        },
+        {
+          "label": "Meta XR introduction",
+          "href": "https://www.youtube.com/watch?v=8-shr4UYSRQ"
+        },
+        {
+          "label": "Apple spatial computing overview",
+          "href": "https://www.youtube.com/watch?v=lVAM8ct5fwY&list=PLjODKV8YBFHYA70y_Mrw1Sk2LErTjogpq"
+        },
+        {
+          "label": "Microsoft Mixed Reality basics",
+          "href": "https://www.youtube.com/watch?v=P_I873tL3jw&t=50s"
+        },
+        {
+          "label": "Unity XR overview",
+          "href": "https://www.youtube.com/watch?v=DhqCLamOIQk"
+        },
+        {
+          "label": "Unreal Engine XR introduction",
+          "href": "https://www.youtube.com/watch?v=L9qixi858Ag"
+        },
+        {
+          "label": "Future of XR technology",
+          "href": "https://www.youtube.com/watch?v=uB3JlQWAwfU"
+        },
+        {
+          "label": "Enterprise XR use cases",
+          "href": "https://www.youtube.com/watch?v=YcOQIuHHaCs"
+        },
+        {
+          "label": "XR career roadmap",
+          "href": "https://www.youtube.com/watch?v=QDYfQ5Yz4HQ"
+        },
+        {
+          "label": "XR hardware architecture",
+          "href": "https://www.youtube.com/watch?v=3lwAXsK_PZ8"
+        },
+        {
+          "label": "XR display technology",
+          "href": "https://www.youtube.com/watch?v=E0QLVj9FJ0A"
+        },
+        {
+          "label": "XR optics",
+          "href": "https://www.youtube.com/watch?v=19Ep23ygjj8"
+        },
+        {
+          "label": "XR sensors",
+          "href": "https://www.youtube.com/watch?v=55MK9BSkHaA"
+        },
+        {
+          "label": "Human visual perception",
+          "href": "https://www.youtube.com/watch?v=9PabWXQKz-k"
+        },
+        {
+          "label": "Meta Quest developer hub",
+          "href": "https://developer.oculus.com/"
+        },
+        {
+          "label": "Khronos OpenXR (the cross-platform XR standard)",
+          "href": "https://www.khronos.org/openxr/"
+        }
+      ]
+    },
+    {
+      "title": "Phase 1 — Foundations (Weeks 2–6)",
+      "goal": "get the programming, math, and 3D basics every XR developer needs before the engine.",
+      "links": [
+        {
+          "label": "C# full course",
+          "href": "https://www.youtube.com/watch?v=GhQdlIFylQ8"
+        },
+        {
+          "label": "C# tour (Microsoft docs)",
+          "href": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/"
+        },
+        {
+          "label": "C++ fundamentals",
+          "href": "https://youtu.be/vLnPwxZdW4Y?si=PWkD_D8QC5Xo5-kZ"
+        },
+        {
+          "label": "Computer graphics (course playlist)",
+          "href": "https://www.youtube.com/watch?v=W6yEALqsD7k&list=PL9_jI1bdZmz2emSh0UQ5iOdT2xRHFHL7E"
+        },
+        {
+          "label": "Vector mathematics",
+          "href": "https://www.youtube.com/watch?v=2_21erD-nBg&list=PL0h9jlLEdduOAyrst-S-ulUuCBbOdJKsm"
+        },
+        {
+          "label": "Matrix mathematics",
+          "href": "https://www.youtube.com/watch?v=Ag1arLzxy2k&list=PLql0qQWQbo6nYjo2aqgiKh_kwm8YoyhEP"
+        },
+        {
+          "label": "3D coordinate systems (concept)",
+          "href": "https://www.youtube.com/watch?v=QgRxnVjxIsY"
+        },
+        {
+          "label": "3D coordinate systems (course)",
+          "href": "https://www.youtube.com/watch?v=EzJP9uwV3ms&list=PLfJErVpOM9QGPo3WopWkHzEtrnVV2q5pX"
+        },
+        {
+          "label": "3D transformations",
+          "href": "https://www.youtube.com/watch?v=1z1S2kQKXDs"
+        },
+        {
+          "label": "Quaternions",
+          "href": "https://www.youtube.com/watch?v=d4EgbgTm0Bg"
+        },
+        {
+          "label": "Trigonometry",
+          "href": "https://www.youtube.com/watch?v=g8VCHoSk5_o&list=PL0o_zxa4K1BVCB8iCVCGOES9pEF6byTMT"
+        },
+        {
+          "label": "Raycasting",
+          "href": "https://www.youtube.com/watch?v=M1c5TcdITVs&list=PLy4zsTUHwGJKolO9Ko_j6IStFIJnTYBul"
+        },
+        {
+          "label": "Interpolation",
+          "href": "https://www.youtube.com/watch?v=r9EGTMQg6OQ&list=PLep340oM2dkDFb_5Y2ccVIyU9kC34GSC1"
+        },
+        {
+          "label": "Collision detection",
+          "href": "https://www.youtube.com/watch?v=8JJ-4JgR7Dg"
+        },
+        {
+          "label": "Physics for game development",
+          "href": "https://www.youtube.com/watch?v=3lBYVSplAuo"
+        },
+        {
+          "label": "Math for game dev",
+          "href": "https://www.youtube.com/watch?v=fjOdtSu4Lm4&list=PLImQaTpSAdsArRFFj8bIfqMk2X7Vlf3XF"
+        },
+        {
+          "label": "Computational geometry",
+          "href": "https://www.youtube.com/watch?v=_vfCXMSLMAU&list=PLNPbxFpuCy0-6GIUmiHCvj0H0hNxstOie"
+        },
+        {
+          "label": "Calculus for computer graphics",
+          "href": "https://www.youtube.com/watch?v=vLSphLtKQ0o&list=PLplnkTzzqsZTfYh4UbhLGpI5kGd5oW_Hh"
+        },
+        {
+          "label": "Probability for computer science",
+          "href": "https://www.youtube.com/watch?v=2MuDZIAzBMY"
+        },
+        {
+          "label": "Numerical methods",
+          "href": "https://www.youtube.com/watch?v=3j0c_FhOt5U&list=PLU6SqdYcYsfIk1VhXxIYNPFU67ym6gae8"
+        },
+        {
+          "label": "Spatial mathematics",
+          "href": "https://www.youtube.com/watch?v=AJMuSRluyBY&list=PLueRIEUPh6zTk8muU-iGAyOIEqSzAAusi"
+        },
+        {
+          "label": "Camera geometry",
+          "href": "https://www.youtube.com/watch?v=S-UHiFsn-GI&list=PL2zRqk16wsdoCCLpou-dGo7QQNks1Ppzo"
+        },
+        {
+          "label": "3D modeling fundamentals",
+          "href": "https://www.youtube.com/watch?v=JdXhR6S7J5s&list=PLmOmCl3Ryy5_Dkrt9vnvBYKx08lkXmSfu"
+        },
+        {
+          "label": "Blender crash intro",
+          "href": "https://www.youtube.com/watch?v=z-Xl9tGqH14"
+        },
+        {
+          "label": "Blender donut tutorial (the classic first project)",
+          "href": "https://www.youtube.com/watch?v=-tbSCMbJA6o&list=PLjEaoINr3zgGUwGwXlj9kBe7TrVWNjkyv"
+        },
+        {
+          "label": "UV mapping",
+          "href": "https://www.youtube.com/watch?v=YjwtQRsFe1g&list=PLbxLlP-Vyt-9-XMm4O98EaYu1c7A8Pivi"
+        },
+        {
+          "label": "PBR texturing",
+          "href": "https://www.youtube.com/watch?v=_ZbkOZNgwNk"
+        },
+        {
+          "label": "3D file formats (FBX, glTF, etc.)",
+          "href": "https://www.youtube.com/watch?v=L6a7Ci6_Qy4"
+        },
+        {
+          "label": "Blender",
+          "href": "https://www.blender.org/"
+        }
+      ]
+    },
+    {
+      "title": "Phase 2 — Learn your engine (Weeks 7–12)",
+      "goal": "get comfortable in Unity or Unreal, your workshop where everything gets assembled.",
+      "links": [
+        {
+          "label": "Unity engine (beginner playlist)",
+          "href": "https://www.youtube.com/watch?v=j48LtUkZRjU&list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6"
+        },
+        {
+          "label": "Unity scripting (C#)",
+          "href": "https://www.youtube.com/watch?v=Z0Z7xc18CcA&list=PLX2vGYjWbI0S9-X2Q021GUtolTqbUBB9B"
+        },
+        {
+          "label": "more scripting",
+          "href": "https://www.youtube.com/watch?v=9tMvzrqBUP8&list=PLytjVIyAOStpT8xJyijH4uG4nEPexvj18"
+        },
+        {
+          "label": "Unity physics",
+          "href": "https://www.youtube.com/watch?v=x0LUiE0dxP0&list=PL6sL8yhcAsqVEWS5lzeWu3yA1LIb9rxx5"
+        },
+        {
+          "label": "Unity Input System",
+          "href": "https://www.youtube.com/watch?v=TiTKAseu17A&list=PLX2vGYjWbI0RpLvO3B7aH-ObfcOifMD20"
+        },
+        {
+          "label": "Unity UI Toolkit",
+          "href": "https://www.youtube.com/watch?v=i85OSs0fYvI&list=PLX2vGYjWbI0S3Zx5Dv7htBcWLBfKWf2qI"
+        },
+        {
+          "label": "Unity animation",
+          "href": "https://www.youtube.com/watch?v=-FhvQDqmgmU&list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO"
+        },
+        {
+          "label": "Unity rendering",
+          "href": "https://www.youtube.com/watch?v=fBQvL5YR3eg&t=332s"
+        },
+        {
+          "label": "Unity Shader Graph",
+          "href": "https://www.youtube.com/watch?v=TbZYoSu1w8Y&list=PLsaDw3p1XpJiGHPnA8gZH6gO2gQYz3JH1"
+        },
+        {
+          "label": "Unity audio",
+          "href": "https://www.youtube.com/watch?v=OchYfH0wb0U&list=PLzlEBXWjqM97U5rHMERc82sTXRBoSB_Fu"
+        },
+        {
+          "label": "Unity asset management",
+          "href": "https://www.youtube.com/watch?v=C9iHZDlnXdk&list=PLzDRvYVwl53shHd9LVWCZOi8o9TQpRpvI"
+        },
+        {
+          "label": "Unity Learn (official free courses)",
+          "href": "https://learn.unity.com/"
+        },
+        {
+          "label": "Unreal Engine 5 (beginner playlist)",
+          "href": "https://www.youtube.com/watch?v=L9qixi858Ag&list=PLIn-yd4vnXbjWeYqU7epakdnVzoysMToy"
+        },
+        {
+          "label": "Unreal Blueprints",
+          "href": "https://www.youtube.com/watch?v=IipvT6aGinM&list=PL2A3wMhmbeAq3WOT7kQ0EGby1YMb0zj5_"
+        },
+        {
+          "label": "Unreal C++",
+          "href": "https://www.youtube.com/watch?v=8E0ZbBfNF2E&list=PLoReGgpfex3z12PPCPK7W76Y2q1KNQtxH"
+        },
+        {
+          "label": "Unreal gameplay framework",
+          "href": "https://www.youtube.com/watch?v=4ZW1BhGMYz0&list=PLiQYzKO1wWO_W-XV0BxELKePNz_YS5M_u"
+        },
+        {
+          "label": "Enhanced Input",
+          "href": "https://www.youtube.com/watch?v=bIo97TLsXkY"
+        },
+        {
+          "label": "Unreal physics",
+          "href": "https://www.youtube.com/watch?v=4GNCtl3vQec&list=PLEp7216xGGII6tRXPfxbPGPec1VWRWDSO"
+        },
+        {
+          "label": "Unreal animation",
+          "href": "https://www.youtube.com/watch?v=ywtvn1uncZo&list=PLZlv_N0_O1gYHXkc5-_6jajoKL-66SpNP"
+        },
+        {
+          "label": "more animation",
+          "href": "https://www.youtube.com/watch?v=FlF-n7U1ogw&list=PLZlv_N0_O1gZWzNFLQiawPLg9VW6ncowW"
+        },
+        {
+          "label": "Unreal materials",
+          "href": "https://www.youtube.com/watch?v=uQG0SWv5lbw&list=PL78XDi0TS4lFlOVKsNC6LR4sCQhetKJqs"
+        },
+        {
+          "label": "Unreal Niagara (VFX)",
+          "href": "https://www.youtube.com/watch?v=SAAZRWBry_I&list=PLnvAM3V78M2pD4oN07PiwR9Q111d7G4-I"
+        },
+        {
+          "label": "Unreal rendering",
+          "href": "https://www.youtube.com/watch?v=yqGlyhPXy5A"
+        },
+        {
+          "label": "Unreal Engine docs",
+          "href": "https://dev.epicgames.com/documentation/en-us/unreal-engine"
+        }
+      ]
+    },
+    {
+      "title": "Phase 3 — Practice with small games (Weeks 13–16)",
+      "goal": "cement input, physics, and UI by finishing small non-AR/VR games before you add the complexity of headsets.",
+      "links": [
+        {
+          "label": "Unity Learn (Roll-a-Ball, Microgames, beginner pathways)",
+          "href": "https://learn.unity.com/"
+        },
+        {
+          "label": "Unreal Engine docs (Your First Hour, first game)",
+          "href": "https://dev.epicgames.com/documentation/en-us/unreal-engine"
+        }
+      ]
+    },
+    {
+      "title": "Phase 4 — AR/VR basics (Weeks 17–22)",
+      "goal": "put your engine skills into a headset or phone. This is where it finally becomes XR.",
+      "links": [
+        {
+          "label": "AR fundamentals",
+          "href": "https://www.youtube.com/watch?v=QpbJwad6v_s"
+        },
+        {
+          "label": "more fundamentals",
+          "href": "https://www.youtube.com/watch?v=G0eKzU_fV00"
+        },
+        {
+          "label": "AR coordinate systems",
+          "href": "https://www.youtube.com/watch?v=AOk-aY7ZGSA&list=PLMXAf0aPgIuW8VVdnaOxRf2Ul3wT4oOt2"
+        },
+        {
+          "label": "AR camera tracking",
+          "href": "https://www.youtube.com/watch?v=02YRwQsaFeg&list=PLPJUho5jpFX-QomGPtAqpEKacSOjUQ5UH"
+        },
+        {
+          "label": "Plane detection",
+          "href": "https://www.youtube.com/watch?v=bJK4L-JaWoA&list=PLxir0iybAvcN4TZprmJ3fJgMuEsAGfgm8"
+        },
+        {
+          "label": "Spatial anchors",
+          "href": "https://www.youtube.com/watch?v=QPUV3LmscWE"
+        },
+        {
+          "label": "anchors course",
+          "href": "https://www.youtube.com/watch?v=lQtFt69zqCE&list=PLk6mkhg-ZCLf_3n-KivLVxTGIn7d4lWTM"
+        },
+        {
+          "label": "Virtual Reality development",
+          "href": "https://www.youtube.com/watch?v=gdTxFUCS0Vo"
+        },
+        {
+          "label": "VR intro",
+          "href": "https://www.youtube.com/watch?v=h3rKvsFTfPA"
+        },
+        {
+          "label": "VR hardware",
+          "href": "https://www.youtube.com/watch?v=XPsNgaHhXeQ"
+        },
+        {
+          "label": "VR hardware 2",
+          "href": "https://www.youtube.com/watch?v=tEdgPrK5vE4"
+        },
+        {
+          "label": "VR hardware 3",
+          "href": "https://www.youtube.com/watch?v=co4mlTTquA4"
+        },
+        {
+          "label": "VR tracking",
+          "href": "https://www.youtube.com/watch?v=9o4Wcte1yyU&list=PLnTmmgFfgeX8JIoxRW4r1DJmlflpdKrKR"
+        },
+        {
+          "label": "VR interaction",
+          "href": "https://www.youtube.com/watch?v=8r2Fzwca20Y&list=PL7qDeMxUPYmwZ7dAWuxaKdNJmVRl29YYp"
+        },
+        {
+          "label": "VR locomotion",
+          "href": "https://www.youtube.com/watch?v=zHINMzzwOkM&list=PLKtFFfLev5YF2MSvwWPC9lLHLSudesIaL"
+        },
+        {
+          "label": "VR hand tracking",
+          "href": "https://www.youtube.com/watch?v=mJ3fygb9Aw0"
+        },
+        {
+          "label": "Mixed Reality intro",
+          "href": "https://www.youtube.com/watch?v=Hai7zZYX8D0"
+        },
+        {
+          "label": "MR with Microsoft",
+          "href": "https://www.youtube.com/watch?v=P_I873tL3jw"
+        },
+        {
+          "label": "Spatial computing",
+          "href": "https://www.youtube.com/watch?v=lVAM8ct5fwY&list=PLjODKV8YBFHYA70y_Mrw1Sk2LErTjogpq"
+        },
+        {
+          "label": "Spatial mapping",
+          "href": "https://www.youtube.com/watch?v=zff2aQ1RaVo"
+        },
+        {
+          "label": "Scene understanding",
+          "href": "https://www.youtube.com/watch?v=Zvtfvv1mkW4"
+        },
+        {
+          "label": "MR spatial anchors",
+          "href": "https://www.youtube.com/watch?v=WxtmZLi7i2g"
+        },
+        {
+          "label": "Google ARCore docs",
+          "href": "https://developers.google.com/ar"
+        },
+        {
+          "label": "Apple ARKit docs",
+          "href": "https://developer.apple.com/augmented-reality/arkit/"
+        },
+        {
+          "label": "Unity AR Foundation docs",
+          "href": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest"
+        },
+        {
+          "label": "Unity XR Interaction Toolkit docs",
+          "href": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@latest"
+        },
+        {
+          "label": "Meta Quest developer docs",
+          "href": "https://developer.oculus.com/documentation/"
+        }
+      ]
+    },
+    {
+      "title": "Phase 5 — Comfort, design & intermediate projects (Weeks 23–28)",
+      "goal": "make experiences that feel good, not just work, and build something more ambitious.",
+      "links": [
+        {
+          "label": "Meta (Oculus) VR design guidelines",
+          "href": "https://developer.oculus.com/resources/design-intro/"
+        },
+        {
+          "label": "Google AR design guidelines",
+          "href": "https://designguidelines.withgoogle.com/ar-design/"
+        },
+        {
+          "label": "Computer networking basics",
+          "href": "https://www.youtube.com/watch?v=JFF2vJaN0Cw&list=PLxCzCOWd7aiGFBD2-2joCpWOLUrDLvVV_"
+        },
+        {
+          "label": "Multiplayer game architecture",
+          "href": "https://www.youtube.com/watch?v=77vYKsXC4IE"
+        },
+        {
+          "label": "Network synchronization",
+          "href": "https://www.youtube.com/watch?v=3Eaw1SSIqRg"
+        },
+        {
+          "label": "XR performance optimization",
+          "href": "https://www.youtube.com/watch?v=2J0kDtUGlrY"
+        },
+        {
+          "label": "CPU optimization",
+          "href": "https://www.youtube.com/watch?v=CHndRWqOTxs&list=PLYgbUyF7JhmDehi7PN6OV4OqsAlyip0IY"
+        },
+        {
+          "label": "Rendering optimization",
+          "href": "https://www.youtube.com/watch?v=yJo9lZAEqb0&list=PLAwxTw4SYaPl09X4Rljhy7dZinRCzbHz6"
+        }
+      ]
+    },
+    {
+      "title": "Phase 6 — Specialize, ship & portfolio (Weeks 29 onward)",
+      "goal": "pick a direction, build a project that shows it off, get it onto a device and into a portfolio.",
+      "links": [
+        {
+          "label": "XR project planning",
+          "href": "https://www.youtube.com/watch?v=KGkx6iqQQeY"
+        },
+        {
+          "label": "XR system architecture",
+          "href": "https://www.youtube.com/watch?v=tiHKefWOyrY&list=PL5Lsd0YA4OMFvX88T5xH93NqBALI7TENz"
+        },
+        {
+          "label": "XR software architecture",
+          "href": "https://www.youtube.com/watch?v=xGNGqMLDYI4&list=PLdsOZAx8I5umhnn5LLTNJbFgwA3xbycar"
+        },
+        {
+          "label": "Enterprise XR",
+          "href": "https://www.youtube.com/watch?v=BWWF8w0cZSc"
+        },
+        {
+          "label": "Devpost (AR/VR hackathons)",
+          "href": "https://devpost.com/hackathons"
+        },
+        {
+          "label": "r/virtualreality",
+          "href": "https://www.reddit.com/r/virtualreality/"
+        },
+        {
+          "label": "r/augmentedreality",
+          "href": "https://www.reddit.com/r/augmentedreality/"
+        },
+        {
+          "label": "Computer graphics (course)",
+          "href": "https://www.youtube.com/watch?v=W6yEALqsD7k&list=PL9_jI1bdZmz2emSh0UQ5iOdT2xRHFHL7E"
+        },
+        {
+          "label": "GPU architecture",
+          "href": "https://www.youtube.com/watch?v=4Pi424VJgcE&list=PLxNPSjHT5qvscDTMaIAY9boOOXAJAS7y4"
+        },
+        {
+          "label": "Graphics pipeline",
+          "href": "https://www.youtube.com/watch?v=_riranMmtvI"
+        },
+        {
+          "label": "Real-time rendering",
+          "href": "https://www.youtube.com/watch?v=brDJVEPOeY8"
+        },
+        {
+          "label": "rendering 2",
+          "href": "https://www.youtube.com/watch?v=atPUFkdeB5w"
+        },
+        {
+          "label": "rendering 3",
+          "href": "https://www.youtube.com/watch?v=OvoRKJJQZQk"
+        },
+        {
+          "label": "Real-time lighting",
+          "href": "https://www.youtube.com/watch?v=wwm98VdzD8s"
+        },
+        {
+          "label": "lighting 2",
+          "href": "https://www.youtube.com/watch?v=ONvrAZszgf0"
+        },
+        {
+          "label": "Physically Based Rendering (PBR)",
+          "href": "https://www.youtube.com/watch?v=a4dURVZEi3E"
+        },
+        {
+          "label": "PBR 2",
+          "href": "https://www.youtube.com/watch?v=_ZbkOZNgwNk"
+        },
+        {
+          "label": "Shader programming",
+          "href": "https://www.youtube.com/watch?v=OrWBSN0yasQ&list=PLq4ehwQIHfrUHo2UcxDAl_gcPLb2f3T2y"
+        },
+        {
+          "label": "HLSL programming",
+          "href": "https://www.youtube.com/watch?v=MKio4MNM3CI&list=PL78XDi0TS4lEDHfahG4ddRwZ3AUrOIYcq"
+        },
+        {
+          "label": "Compute shaders",
+          "href": "https://www.youtube.com/watch?v=HH-9nfceXFw"
+        },
+        {
+          "label": "compute shaders 2",
+          "href": "https://www.youtube.com/watch?v=9RHGLZLUuwc"
+        },
+        {
+          "label": "Texture mapping",
+          "href": "https://www.youtube.com/watch?v=fUZHyoeuwVI"
+        },
+        {
+          "label": "Graphics APIs (OpenGL/Vulkan/etc.)",
+          "href": "https://www.youtube.com/watch?v=Jw-g_Zrz4Ys"
+        },
+        {
+          "label": "graphics APIs 2",
+          "href": "https://www.youtube.com/watch?v=zjCDwC9menQ"
+        },
+        {
+          "label": "graphics APIs 3",
+          "href": "https://www.youtube.com/watch?v=OcdBnQqZilE"
+        },
+        {
+          "label": "Post processing",
+          "href": "https://www.youtube.com/watch?v=9tjYz6Ab0oc"
+        },
+        {
+          "label": "post processing 2",
+          "href": "https://www.youtube.com/watch?v=ipKQt0BxQSA&list=PL78XDi0TS4lGORvoEKCyw_6dO9tzlu6Ox"
+        },
+        {
+          "label": "Real-time ray tracing",
+          "href": "https://www.youtube.com/watch?v=lFnWy0Odsh8"
+        },
+        {
+          "label": "ray tracing 2",
+          "href": "https://www.youtube.com/watch?v=NIAUFnNZGhE&list=PLn3eTxaOtL2Md9tyeycECvgT-FMsf0uAd"
+        },
+        {
+          "label": "XR rendering",
+          "href": "https://www.youtube.com/watch?v=vHb9q4q2eJY"
+        },
+        {
+          "label": "Graphics optimization",
+          "href": "https://www.youtube.com/watch?v=SylFhDMHDnQ"
+        },
+        {
+          "label": "XR rendering optimization",
+          "href": "https://www.youtube.com/watch?v=2J0kDtUGlrY"
+        },
+        {
+          "label": "Computer vision fundamentals",
+          "href": "https://www.youtube.com/watch?v=3LaVxEX3F0o&list=PLwdnzlV3ogoVsma5GmBSsgJM6gHv1QoAo"
+        },
+        {
+          "label": "CV course",
+          "href": "https://www.youtube.com/watch?v=Tu11SMJGGIA&list=PLPTV0NXA_ZSgmWYoSpY_2EJzPJjkke4Az"
+        },
+        {
+          "label": "Deep learning for computer vision",
+          "href": "https://www.youtube.com/watch?v=2fq9wYslV0A&list=PLoROMvodv4rOmsNzYBMe0gJY2XS8AQg16"
+        },
+        {
+          "label": "OpenCV",
+          "href": "https://www.youtube.com/watch?v=MVkny_XLK_U&list=PLjVLYmrlmjGelmHXLZ0ukHdb-jjvG6rRm"
+        },
+        {
+          "label": "Image processing with OpenCV",
+          "href": "https://www.youtube.com/watch?v=oUJs03eZ0S8&list=PLKnIA16_RmvYXDBJ5WRDuQRSzFJs93pYR"
+        },
+        {
+          "label": "OpenCV Python tutorial",
+          "href": "https://www.youtube.com/watch?v=qCR2Weh64h4&list=PLzMcBGfZo4-lUA8uGjeXhBUUzPYc6vZRn"
+        },
+        {
+          "label": "Camera geometry",
+          "href": "https://www.youtube.com/watch?v=S-UHiFsn-GI&list=PL2zRqk16wsdoCCLpou-dGo7QQNks1Ppzo"
+        },
+        {
+          "label": "Camera calibration",
+          "href": "https://www.youtube.com/watch?v=MfZl_kWgEt8&t=2300s"
+        },
+        {
+          "label": "Feature detection",
+          "href": "https://www.youtube.com/watch?v=PBTrwymDVCg&list=PLSK7NtBWwmpR8VfRwSLrflmmthToXzTe_"
+        },
+        {
+          "label": "Object detection",
+          "href": "https://www.youtube.com/watch?v=t-phGBfPEZ4&list=PLhhyoLH6Ijfw0TpCTVTNk42NN08H6UvNq"
+        },
+        {
+          "label": "Image segmentation",
+          "href": "https://www.youtube.com/watch?v=onWJQY5oFhs&list=PL2zRqk16wsdop2EatuowXBX5C-r2FdyNt"
+        },
+        {
+          "label": "Pose estimation",
+          "href": "https://www.youtube.com/watch?v=dTG1ATe-A2M&list=PLoEMreTa9CNmPGaVQYDWydc2ZmEt6zdrV"
+        },
+        {
+          "label": "Face tracking",
+          "href": "https://www.youtube.com/watch?v=cnmMSZbVU4Y&list=PLS1QulWo1RIbp_ImnSEWEMRLnJVfEc-GR"
+        },
+        {
+          "label": "Hand tracking",
+          "href": "https://www.youtube.com/watch?v=a99p_fAr6e4&list=PL0FM467k5KSyt5o3ro2fyQGt-6zRkHXRv"
+        },
+        {
+          "label": "Optical flow",
+          "href": "https://www.youtube.com/watch?v=HrliyOsZEQE"
+        },
+        {
+          "label": "optical flow 2",
+          "href": "https://www.youtube.com/watch?v=lnXFcmLB7sM&list=PL2zRqk16wsdoYzrWStffqBAoUY8XdvatV"
+        },
+        {
+          "label": "IMU sensor fusion",
+          "href": "https://www.youtube.com/watch?v=6qV3YjFppuc&list=PLn8PRpmsu08ryYoBpEKzoMOveSTyS-h4a"
+        },
+        {
+          "label": "Depth sensing",
+          "href": "https://www.youtube.com/watch?v=1GhZLZdsDlQ"
+        },
+        {
+          "label": "LiDAR technology",
+          "href": "https://www.youtube.com/watch?v=jjfxRxbusvM"
+        },
+        {
+          "label": "Visual SLAM",
+          "href": "https://www.youtube.com/watch?v=9ZQki5qZfpY"
+        },
+        {
+          "label": "3D asset pipeline",
+          "href": "https://www.youtube.com/watch?v=hrOg_ATIQ2s&list=PLpdzsEGLtOfFph19m7yLKkYBwjETuK9NP"
+        },
+        {
+          "label": "3D modeling",
+          "href": "https://www.youtube.com/watch?v=bChytx8PHvU"
+        },
+        {
+          "label": "Hard surface modeling",
+          "href": "https://www.youtube.com/watch?v=_h9al4F74F8&list=PLna3xnVh6ieH7HNZsNDBk189MjG9vWE_F"
+        },
+        {
+          "label": "Digital sculpting",
+          "href": "https://www.youtube.com/watch?v=RzqcRIr0BK0&list=PLmt9lWypLZH4e1rRtmyTiENhF8hcYXiBF"
+        },
+        {
+          "label": "Substance Painter",
+          "href": "https://www.youtube.com/watch?v=uWgLjdIr_1k&list=PLh7HzEYi88LL33PFQswNSuY-w-aC1Nf8D"
+        },
+        {
+          "label": "Character rigging",
+          "href": "https://www.youtube.com/watch?v=kkX50pkZT1s&list=PLL3OEv6vd5VA8_FBkeitaeqC0kbcrhMTC"
+        },
+        {
+          "label": "3D animation",
+          "href": "https://www.youtube.com/watch?v=eNKrfLSWNec&list=PLNSuDi1DoGJz6sGYaHXgbYNQ_StJpY6m7"
+        },
+        {
+          "label": "Blender lighting",
+          "href": "https://www.youtube.com/watch?v=aafyp5g1CjI&list=PLsGl9GczcgBsZdwrobBkXT_A8jse09yRz"
+        },
+        {
+          "label": "Game asset optimization",
+          "href": "https://www.youtube.com/watch?v=j3G9zn4cu-U&list=PLLnvxH5YKLoLtfH-azBLfDq7D23eMcJn3"
+        },
+        {
+          "label": "Game asset pipeline",
+          "href": "https://www.youtube.com/watch?v=hrOg_ATIQ2s&list=PLpdzsEGLtOfFph19m7yLKkYBwjETuK9NP"
+        },
+        {
+          "label": "CAD to Unity",
+          "href": "https://www.youtube.com/watch?v=kwDNSLsTZTE&list=PL7UArmtNIA4nyVltX2uAfkxZYeZapvdqJ"
+        },
+        {
+          "label": "Game art pipeline",
+          "href": "https://www.youtube.com/watch?v=fJps8QxOh4s&list=PLBi3xvwvY3dncU0vlOi7gov3AFmXhRTOm"
+        },
+        {
+          "label": "Apple spatial computing",
+          "href": "https://www.youtube.com/watch?v=lVAM8ct5fwY&list=PLjODKV8YBFHYA70y_Mrw1Sk2LErTjogpq"
+        },
+        {
+          "label": "visionOS intro",
+          "href": "https://www.youtube.com/watch?v=1yTXr5bX2wQ&list=PLHFlHpPjgk71fRK2iRINiPZxfhYt7oSnC"
+        },
+        {
+          "label": "Vision Pro overview",
+          "href": "https://www.youtube.com/watch?v=3yLBYt-FM08"
+        },
+        {
+          "label": "visionOS architecture",
+          "href": "https://www.youtube.com/watch?v=V-mIIcvYrh0&list=PL8seg1JPkqgEVRiyb7zbo1T4FdcwJUxic"
+        },
+        {
+          "label": "architecture 2",
+          "href": "https://www.youtube.com/watch?v=ITXwxtdcGtk"
+        },
+        {
+          "label": "SwiftUI for visionOS",
+          "href": "https://www.youtube.com/watch?v=HruXOwc966I&list=PLKKoWAz_o0UilJvQog5cs9UerfcT6ezQK"
+        },
+        {
+          "label": "RealityKit",
+          "href": "https://www.youtube.com/watch?v=iuzqdw8gfzQ&list=PLBv1NzmBcY51F-pdOIywpndccaB21NTid"
+        },
+        {
+          "label": "RealityKit 2",
+          "href": "https://www.youtube.com/watch?v=jjCsI56XavI&list=PLb0SG4T4tfPyQF-hMntGxaKqUJOKZQ2QX"
+        },
+        {
+          "label": "Reality Composer Pro",
+          "href": "https://www.youtube.com/watch?v=uIGc9YJd93M&list=PL7crhW9G-1gTqC0qV_O6Mz9KMlHTFy9Kk"
+        },
+        {
+          "label": "Apple visionOS docs",
+          "href": "https://developer.apple.com/visionos/"
+        },
+        {
+          "label": "Microsoft Learn: Mixed Reality",
+          "href": "https://learn.microsoft.com/en-us/windows/mixed-reality/"
+        },
+        {
+          "label": "Mixed Reality Toolkit (MRTK)",
+          "href": "https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/"
+        },
+        {
+          "label": "Cloud XR",
+          "href": "https://www.youtube.com/watch?v=agQc84QTliU"
+        },
+        {
+          "label": "Digital twins",
+          "href": "https://www.youtube.com/watch?v=2hnoGo27uf8"
+        },
+        {
+          "label": "Volumetric capture",
+          "href": "https://www.youtube.com/watch?v=umyglbDr4IE"
+        },
+        {
+          "label": "Neural Radiance Fields (NeRF)",
+          "href": "https://www.youtube.com/watch?v=CRlN-cYFxTk"
+        },
+        {
+          "label": "Photogrammetry",
+          "href": "https://www.youtube.com/watch?v=1DgAEZaW7ns&list=PLFVaF2PaonOGzDFQFoUDbb-JzT1oG73Ks"
+        },
+        {
+          "label": "SIGGRAPH (computer graphics research)",
+          "href": "https://www.siggraph.org/"
+        },
+        {
+          "label": "IEEE VR (the main academic XR conference)",
+          "href": "https://ieeevr.org/"
+        },
+        {
+          "label": "Devpost hackathons",
+          "href": "https://devpost.com/hackathons"
+        },
+        {
+          "label": "Unity Learn",
+          "href": "https://learn.unity.com/"
+        },
+        {
+          "label": "Unreal Engine docs",
+          "href": "https://dev.epicgames.com/documentation/en-us/unreal-engine"
+        }
+      ]
+    }
+  ]
+}

@@ -1,11 +1,10 @@
+const repository = 'https://github.com/Njack-IITP/CSEC-HELLO-WORLD-2026';
+
 export default {
   slug: 'cyber-security',
   division: 'Cyber Security',
-  title: 'Cyber Security Roadmap',
-  source: {
-    href: 'https://github.com/Njack-IITP/CSEC-HELLO-WORLD-2026',
-    label: 'Open the bootcamp repository'
-  },
+  title: 'CSEC Hello World 2026',
+  source: { href: repository, label: 'Open the bootcamp repository' },
   chapters: [
     {
       id: 'introduction',
@@ -13,82 +12,51 @@ export default {
       content: (
         <>
           <p>
-            CSEC Hello World is NJACK’s introductory bootcamp. Its Computers and Internet tracks
-            build two complementary views of security, from how a program runs to how applications
-            exchange and protect data.
+            NJACK’s seven-day cybersecurity bootcamp for IIT Patna freshers has two parallel tracks,
+            Computers and Internet. On the final day, learners pair with someone from the other
+            track for a joint capstone.
           </p>
           <p>
-            Choose the track that interests you and learn the fundamentals first. The two tracks
-            come together for the bootcamp’s team project.
+            The <a href={repository}>original CSEC Hello World repository</a> is the starting point
+            for both tracks.
           </p>
         </>
       )
     },
     {
       id: 'computer-fundamentals',
-      title: 'Computers and operating systems',
+      title: 'Computers track',
       content: (
-        <>
-          <p>
-            Use a local development environment to learn how the operating system runs your
-            programs. Practice navigating directories, working with files, and understanding users
-            and permissions.
-          </p>
-          <h3>What to learn</h3>
-          <ul>
-            <li>Distinguish source code, compiled programs, processes, and shared libraries.</li>
-            <li>Explain how a program uses stack and heap memory.</li>
-            <li>Recognize why programs validate inputs, check bounds, and handle errors.</li>
-            <li>Use the compiler’s warnings and a debugger to understand a program you wrote.</li>
-          </ul>
-        </>
+        <p>
+          The Computers track covers how programs become binaries, how memory and the stack work,
+          and the fundamentals of reverse engineering. Its materials are under{' '}
+          <strong>Computers</strong> in the original repository.
+        </p>
       )
     },
     {
       id: 'internet-and-web',
-      title: 'Internet and web fundamentals',
+      title: 'Internet track',
       content: (
-        <>
-          <p>
-            Follow a request from a browser to a web server. Understand how DNS finds a host, how
-            TCP carries data, and how HTTP represents requests and responses.
-          </p>
-          <h3>What to learn</h3>
-          <ul>
-            <li>Explain how IP addresses, ports, routers, and the transport layer fit together.</li>
-            <li>
-              Read the methods, headers, and status codes from a request to your own local site.
-            </li>
-            <li>
-              Explain how HTTPS protects a connection and how session cookies maintain a login.
-            </li>
-            <li>Understand the purpose of browser origins and origin boundaries.</li>
-          </ul>
-        </>
+        <p>
+          The Internet track covers how the web works, networking, web security, and digital
+          forensics. Its materials are under <strong>Internet</strong> in the original repository.
+        </p>
       )
     },
     {
-      id: 'defensive-practice',
-      title: 'Defensive practice',
+      id: 'bootcamp-format',
+      title: 'Bootcamp format',
       content: (
         <>
           <p>
-            Apply both tracks to a small application you control. Start by listing its entry points,
-            data, and accounts and deciding who should have access to each.
+            The bootcamp paired a short walkthrough with a daily challenge. The repository also
+            contains the event timeline, submission guide, and platform setup details.
           </p>
-          <h3>Practice checklist</h3>
-          <ul>
-            <li>Validate incoming data and check authorization in server-side handlers.</li>
-            <li>
-              Keep credentials outside tracked files and limit access to sensitive operations.
-            </li>
-            <li>
-              Review your own application logs to explain normal requests and failed sign-ins.
-            </li>
-            <li>
-              Write a regression test for an access control rule and document the expected behavior.
-            </li>
-          </ul>
+          <p>
+            The original setup calls for a Linux environment, browser, and terminal. It also
+            describes macOS alternatives for both tracks.
+          </p>
         </>
       )
     }
