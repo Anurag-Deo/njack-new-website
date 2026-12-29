@@ -59,19 +59,18 @@ const Modal = dynamic(() => import('react-notion-x/build/third-party/modal').the
   ssr: false
 });
 
-export const NotionPage = ({ recordMap, rootPageId, embedded = false }) => {
+export const NotionPage = ({ recordMap, rootPageId }) => {
   if (!recordMap) return null;
 
   const title = getPageTitle(recordMap);
   return (
     <>
-      {!embedded && (
-        <Head>
-          <meta name="description" content="React Notion X Minimal Demo" />
+      <Head>
+        <meta name="description" content="React Notion X Minimal Demo" />
 
-          <title>{`NJACK | ${title}`}</title>
-          <style>
-            {`
+        <title>{`NJACK | ${title}`}</title>
+        <style>
+          {`
             .notion-app{
               background-color: #111 !important;
             }
@@ -103,14 +102,13 @@ export const NotionPage = ({ recordMap, rootPageId, embedded = false }) => {
               color: white !important;
             }
           `}
-          </style>
-        </Head>
-      )}
+        </style>
+      </Head>
 
       <NotionRenderer
         recordMap={recordMap}
         fullPage={true}
-        darkMode={embedded}
+        darkMode={false}
         rootPageId={rootPageId}
         mapPageUrl={notionPageUrl}
         components={{

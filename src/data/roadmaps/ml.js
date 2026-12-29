@@ -1,48 +1,43 @@
-import ResourcePage from '@/components/ResourcePage';
 import styles from '@/components/ResourcePage.module.css';
 
 const crashCourse = 'https://developers.google.com/machine-learning/crash-course';
 const cs231n = 'https://cs231n.stanford.edu/';
 
-export default function ML() {
-  return (
-    <ResourcePage
-      division="Machine Learning"
-      pageId="3ff8b67a1e0c4611bd334a4612202906"
-      roadmap={{
-        title: 'NJACK ML Fresher Roadmap',
-        description:
-          'A self-paced path from Python fundamentals to a first independent ML project.',
-        href: '/roadmaps/ML%20Roadmap.md',
-        label: 'Download Markdown',
-        download: true
-      }}
-    >
-      <div className={styles.roadmapBody}>
-        <nav className={styles.contentSection} aria-labelledby="ml-learning-path">
-          <h3 id="ml-learning-path">Learning path</h3>
+export default {
+  slug: 'ml',
+  division: 'Machine Learning',
+  title: 'NJACK ML Fresher Roadmap',
+  source: { href: '/roadmaps/ML%20Roadmap.md', label: 'Download Markdown', download: true },
+  chapters: [
+    {
+      id: 'introduction',
+      title: 'Introduction',
+      content: (
+        <>
           <p>
-            The roadmap assumes familiarity with calculus, linear algebra, and probability. Use each
-            phase’s checklist to decide when to move on.
+            This self-paced roadmap starts with Python and ends with an independent machine learning
+            project. It assumes a background in calculus, linear algebra, and probability.
           </p>
+          <p>
+            Use each phase’s checklist to decide when to move on. If you already know the material,
+            skip optional tutorials and use primary sources such as{' '}
+            <a href="https://d2l.ai/">Dive into Deep Learning</a> and the CS231n assignments.
+          </p>
+          <h3>What you’ll learn</h3>
           <ol>
-            <li>
-              <a href="#python">Python, NumPy, and math</a>
-            </li>
-            <li>
-              <a href="#neural-networks">Neural network foundations</a>
-            </li>
-            <li>
-              <a href="#pytorch">Practical deep learning with PyTorch</a>
-            </li>
-            <li>
-              <a href="#specialization">Specialization</a>
-            </li>
+            <li>Vectorize array operations and predict NumPy broadcasting.</li>
+            <li>Implement backpropagation and explain what autograd does.</li>
+            <li>Train, evaluate, and diagnose small models in PyTorch.</li>
+            <li>Build a project in NLP, computer vision, or reinforcement learning.</li>
           </ol>
-        </nav>
-
-        <section className={styles.contentSection} aria-labelledby="python">
-          <h3 id="python">Phase 1. Python, NumPy, and math</h3>
+        </>
+      )
+    },
+    {
+      id: 'python',
+      title: 'Phase 1 · Python, NumPy, and math',
+      content: (
+        <>
           <ul>
             <li>
               Work through the{' '}
@@ -77,15 +72,19 @@ export default function ML() {
               </li>
             </ul>
           </details>
-          <h4>Before you move on</h4>
+          <h3>Before you move on</h3>
           <ul>
             <li>Write vectorized NumPy operations without manual loops.</li>
             <li>Predict whether two array shapes broadcast.</li>
           </ul>
-        </section>
-
-        <section className={styles.contentSection} aria-labelledby="neural-networks">
-          <h3 id="neural-networks">Phase 2. Neural network foundations</h3>
+        </>
+      )
+    },
+    {
+      id: 'neural-networks',
+      title: 'Phase 2 · Neural network foundations',
+      content: (
+        <>
           <ul>
             <li>
               <a href="https://www.cs.cmu.edu/~ninamf/courses/601sp15/lectures.shtml">
@@ -112,16 +111,20 @@ export default function ML() {
               to implement backpropagation. Review classes, recursion, and closures first.
             </li>
           </ul>
-          <h4>Before you move on</h4>
+          <h3>Before you move on</h3>
           <ul>
             <li>Explain a forward pass and a backward pass.</li>
             <li>Implement backpropagation for a small computational graph.</li>
             <li>Explain which steps autograd automates.</li>
           </ul>
-        </section>
-
-        <section className={styles.contentSection} aria-labelledby="pytorch">
-          <h3 id="pytorch">Phase 3. Practical deep learning with PyTorch</h3>
+        </>
+      )
+    },
+    {
+      id: 'pytorch',
+      title: 'Phase 3 · Practical deep learning with PyTorch',
+      content: (
+        <>
           <ul>
             <li>
               Start with the{' '}
@@ -144,7 +147,7 @@ export default function ML() {
               Finish the remaining modules in <a href={crashCourse}>Google’s ML Crash Course</a>.
             </li>
           </ul>
-          <h4>Before you move on</h4>
+          <h3>Before you move on</h3>
           <ul>
             <li>Build, train, and evaluate an MLP and a CNN independently.</li>
             <li>Explain what convolution adds to a fully connected network.</li>
@@ -152,12 +155,16 @@ export default function ML() {
               Spot overfitting from training and validation curves and name two ways to address it.
             </li>
           </ul>
-        </section>
-
-        <section className={styles.contentSection} aria-labelledby="specialization">
-          <h3 id="specialization">Phase 4. Specialization</h3>
+        </>
+      )
+    },
+    {
+      id: 'specialization',
+      title: 'Phase 4 · Specialization',
+      content: (
+        <>
           <p>Choose one direction for an independent project.</p>
-          <h4>Natural language processing</h4>
+          <h3>Natural language processing</h3>
           <ul>
             <li>
               Study attention with{' '}
@@ -174,7 +181,7 @@ export default function ML() {
               Continue Karpathy’s Zero to Hero series from makemore through building a GPT model.
             </li>
           </ul>
-          <h4>Computer vision</h4>
+          <h3>Computer vision</h3>
           <ul>
             <li>
               Continue <a href={cs231n}>CS231n</a> for localization, detection, segmentation, and
@@ -185,7 +192,7 @@ export default function ML() {
               <a href="https://docs.ultralytics.com/">Ultralytics YOLO docs</a>.
             </li>
           </ul>
-          <h4>Reinforcement learning</h4>
+          <h3>Reinforcement learning</h3>
           <ul>
             <li>
               Practice bandits, MDPs, and Q-learning in a small environment such as{' '}
@@ -204,7 +211,7 @@ export default function ML() {
               a deep RL reference and try training a DQN on CartPole.
             </li>
           </ul>
-          <h4>References for any direction</h4>
+          <h3>References for any direction</h3>
           <ul>
             <li>
               <a href="https://d2l.ai/">Dive into Deep Learning</a> is a reference to revisit after
@@ -215,13 +222,13 @@ export default function ML() {
               have those foundations.
             </li>
           </ul>
-          <h4>Before you finish</h4>
+          <h3>Before you finish</h3>
           <ul>
             <li>Complete a project in your chosen direction.</li>
             <li>Use the results to form your own hypotheses about what to try next.</li>
           </ul>
-        </section>
-      </div>
-    </ResourcePage>
-  );
-}
+        </>
+      )
+    }
+  ]
+};
