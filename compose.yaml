@@ -19,10 +19,10 @@ services:
 
   njack-backend:
     image: njack-backend:local
-    build: ../njack-backend
+    build: ./njack-backend
     env_file:
-      - path: ../njack-backend/.env.example
-      - path: ${NJACK_BACKEND_ENV_FILE:-../njack-backend/.env}
+      - path: ./njack-backend/.env.example
+      - path: ${NJACK_BACKEND_ENV_FILE:-./njack-backend/.env}
         required: false
     environment:
       PORT: "4000"

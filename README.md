@@ -1,10 +1,17 @@
 # NJACK website
 
-The frontend is a Next.js static export. The sibling `njack-backend` Git repository serves the site's API.
+The frontend is a Next.js static export. The Node.js API lives in [njack-backend/](njack-backend/).
 
 ## Local development
 
-Start the backend with `npm start` from its repository, then run the following from this repository.
+From the repository root, install and start the backend.
+
+```sh
+npm ci --prefix njack-backend
+npm --prefix njack-backend start
+```
+
+In a second terminal, start the frontend from the same directory.
 
 ```sh
 yarn install
@@ -15,7 +22,7 @@ Open [localhost:3000](http://localhost:3000). The dev server forwards `/api/*` t
 
 ## Docker Compose
 
-From this repository, with `njack-backend` beside it, build and start both services.
+Build and start both services from the repository root.
 
 ```sh
 docker compose up -d --build --wait

@@ -4,5 +4,6 @@
 out
 build
 node_modules
+njack-backend/
 .env*
 *.log

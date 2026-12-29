@@ -5,6 +5,7 @@
 /.pnp
 .pnp.js
 package-lock.json
+!/njack-backend/package-lock.json
 
 # testing
 /coverage
