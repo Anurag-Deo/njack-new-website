@@ -153,7 +153,7 @@ export default function Home({ coords, subcoords, events }) {
                   >
                     <CoordCard
                       coordName={member.name}
-                      coordImage={`https://drive.google.com/uc?export=view&id=${member.image}`}
+                      coordImage={member.image}
                       coordCommittee={member.committee}
                       coordLinkedIn={member.linkedin}
                       coordGitHub={member.github}
@@ -182,7 +182,7 @@ export default function Home({ coords, subcoords, events }) {
                     {member.committee !== 'Overall Coordinator' && (
                       <CoordCard
                         coordName={member.name}
-                        coordImage={`https://drive.google.com/uc?export=view&id=${member.image}`}
+                        coordImage={member.image}
                         coordCommittee={member.committee}
                         coordLinkedIn={member.linkedin}
                         coordGitHub={member.github}
@@ -211,8 +211,9 @@ export default function Home({ coords, subcoords, events }) {
                   if (member.committee === 'CP') {
                     return (
                       <SubCoordCard
-                        key={member.linkedin}
+                        key={member.name}
                         coordName={member.name}
+                        coordImage={member.image}
                         coordLinkedIn={member.linkedin}
                       />
                     );
@@ -226,8 +227,9 @@ export default function Home({ coords, subcoords, events }) {
                   if (member.committee === 'Dev&OS') {
                     return (
                       <SubCoordCard
-                        key={member.linkedin}
+                        key={member.name}
                         coordName={member.name}
+                        coordImage={member.image}
                         coordLinkedIn={member.linkedin}
                       />
                     );
@@ -241,8 +243,9 @@ export default function Home({ coords, subcoords, events }) {
                   if (member.committee === 'ML') {
                     return (
                       <SubCoordCard
-                        key={member.linkedin}
+                        key={member.name}
                         coordName={member.name}
+                        coordImage={member.image}
                         coordLinkedIn={member.linkedin}
                       />
                     );
@@ -254,7 +257,14 @@ export default function Home({ coords, subcoords, events }) {
                 <p>Cyber Security</p>
                 {subcoords.map((member) => {
                   if (member.committee === 'Cybersec') {
-                    return (<SubCoordCard key={member.linkedin} coordName={member.name} coordLinkedIn={member.linkedin} />)
+                    return (
+                      <SubCoordCard
+                        key={member.name}
+                        coordName={member.name}
+                        coordImage={member.image}
+                        coordLinkedIn={member.linkedin}
+                      />
+                    );
                   }
                 })}
               </div>

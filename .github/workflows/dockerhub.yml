@@ -1,0 +1,82 @@
+name: Publish NJACK to Docker Hub
+
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Release tag
+        required: true
+        default: v1.0.0
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docker-hub-${{ inputs.release }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    env:
+      NJACK_RELEASE: ${{ inputs.release }}
+      DOCKERHUB_USERNAME: thekartik747
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check release tag
+        shell: bash
+        run: |
+          if [[ ! "$NJACK_RELEASE" =~ ^[A-Za-z0-9_][A-Za-z0-9_.-]{0,118}$ ]]; then
+            echo "::error::Enter a valid Docker tag suffix, such as v1.0.0."
+            exit 1
+          fi
+
+      - name: Verify Docker Hub repository is private
+        shell: bash
+        env:
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          if [[ -z "$DOCKERHUB_TOKEN" ]]; then
+            echo "::error::Set the DOCKERHUB_TOKEN GitHub Actions secret before publishing."
+            exit 1
+          fi
+          token_payload=$(jq -nc '{identifier: env.DOCKERHUB_USERNAME, secret: env.DOCKERHUB_TOKEN}')
+          hub_token=$(printf '%s' "$token_payload" |
+            curl --fail --silent --show-error --json @- https://hub.docker.com/v2/auth/token |
+            jq -er '.access_token')
+          echo "::add-mask::$hub_token"
+          if ! curl --fail --silent --show-error \
+            --header "Authorization: Bearer $hub_token" \
+            "https://hub.docker.com/v2/namespaces/$DOCKERHUB_USERNAME/repositories/njack" |
+            jq -e '.is_private == true' >/dev/null; then
+            echo "::error::Create or verify access to the private Docker Hub repository thekartik747/njack."
+            exit 1
+          fi
+
+      - uses: docker/setup-qemu-action@v4
+        with:
+          platforms: arm64
+
+      - uses: docker/setup-buildx-action@v4
+
+      - uses: docker/login-action@v4
+        with:
+          username: ${{ env.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Build and publish both images
+        shell: bash
+        run: |
+          docker buildx bake -f compose.yaml -f compose.dockerhub.yaml \
+            --set '*.platform=linux/amd64' --set '*.platform+=linux/arm64' --push
+
+      - name: Confirm the published image tags
+        shell: bash
+        run: |
+          docker buildx imagetools inspect "docker.io/$DOCKERHUB_USERNAME/njack:frontend-$NJACK_RELEASE"
+          docker buildx imagetools inspect "docker.io/$DOCKERHUB_USERNAME/njack:backend-$NJACK_RELEASE"

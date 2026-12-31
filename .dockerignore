@@ -1,0 +1,9 @@
+.git
+.github
+.next
+out
+build
+node_modules
+njack-backend/
+.env*
+*.log

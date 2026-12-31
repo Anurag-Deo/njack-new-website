@@ -1,0 +1,110 @@
+.resources {
+  --accent: #ff9f69;
+  --border: #48413e;
+  width: min(92%, 74rem);
+  margin: 0 auto;
+  padding: clamp(1.75rem, 5vw, 3.5rem) 0;
+  color: white;
+}
+
+.documentHeader,
+.documents {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.documentHeader {
+  justify-content: space-between;
+}
+
+.documentHeader h1 {
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+  line-height: 1.2;
+}
+
+.sourceLink,
+.documents a {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.sourceLink:hover,
+.documents a:hover,
+.documents a[aria-current='page'] {
+  border-color: var(--accent);
+  background: #2a211d;
+}
+
+.resources :is(a, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.viewer,
+.sourceText {
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: #171717;
+}
+
+.viewer {
+  display: block;
+  width: 100%;
+  height: clamp(25rem, 76vh, 62rem);
+  color-scheme: dark;
+}
+
+.sourceText {
+  padding: clamp(1.15rem, 4vw, 2.25rem);
+  color: #e6dfdb;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.sourceText > * + *,
+.sourceText details > :is(p, ul, table) {
+  margin-top: 1rem;
+}
+
+.sourceText :is(h2, h3, h4, a, summary) {
+  color: var(--accent);
+}
+
+.sourceText :is(ul, ol) {
+  padding-left: 1.4rem;
+}
+
+.sourceText summary {
+  cursor: pointer;
+}
+
+.sourceText table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.sourceText :is(th, td) {
+  padding: 0.55rem;
+  border: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.sourceText pre {
+  overflow: auto;
+  padding: 0.75rem;
+  background: #24201e;
+}
+
+.sourceText hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+}

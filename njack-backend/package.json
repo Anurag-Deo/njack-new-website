@@ -1,0 +1,17 @@
+{
+  "name": "njack-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "firebase-admin": "13.10.0",
+    "notion-client": "6.16.0"
+  }
+}

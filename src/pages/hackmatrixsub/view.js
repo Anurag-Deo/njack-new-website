@@ -1,30 +1,15 @@
 import { useEffect, useState } from 'react';
-import { initializeApp } from 'firebase/app';
-import { getFirestore, collection, getDocs, query, orderBy, where } from 'firebase/firestore/lite';
 import styles from '../../styles/view-submissions.module.css';
 import { Header, Footer } from '@/components';
 import Head from 'next/head';
 import Background from '@/components/Background';
 import Loader from '@/components/Loader';
-// Firebase configuration
-const firebaseConfig = {
-  apiKey: 'AIzaSyCfM3WcfsTVz0-FtIEoos6mb6dHJCLTgtw',
-  authDomain: 'njack-cheating-report.firebaseapp.com',
-  projectId: 'njack-cheating-report',
-  storageBucket: 'njack-cheating-report.appspot.com',
-  messagingSenderId: '89908767469',
-  appId: '1:89908767469:web:55a3ff44cb4bc77106bae4',
-  measurementId: 'G-GWF6RPN75H'
-};
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const db = getFirestore(app);
+import { api } from '@/lib/api';
 
 export default function ViewSubmissions() {
   const [submissions, setSubmissions] = useState([]);
   const [filteredSubmissions, setFilteredSubmissions] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const [selectedTrack, setSelectedTrack] = useState('all');
   const [sortBy, setSortBy] = useState('timestamp');
@@ -33,21 +18,6 @@ export default function ViewSubmissions() {
   const [isAdmin, setIsAdmin] = useState(false);
   const [password, setPassword] = useState('');
   const [selectedSubmission, setSelectedSubmission] = useState(null);
-
-  // Authentication check
-  useEffect(() => {
-    const adminCheck = localStorage.getItem('hackmatrix_admin');
-    if (adminCheck === 'true') {
-      setIsAdmin(true);
-    }
-  }, []);
-
-  // Fetch submissions if authenticated
-  useEffect(() => {
-    if (isAdmin) {
-      fetchSubmissions();
-    }
-  }, [isAdmin]);
 
   // Filtering and sorting effect
   useEffect(() => {
@@ -90,46 +60,28 @@ export default function ViewSubmissions() {
     }
   }, [submissions, selectedTrack, sortBy, sortDirection, searchTerm]);
 
-  // Fetch submissions from Firestore
-  const fetchSubmissions = async () => {
-    try {
-      setLoading(true);
-      const submissionsRef = collection(db, 'hackmatrix_submissions');
-      const q = query(submissionsRef, orderBy('timestamp', 'desc'));
-      const submissionsSnapshot = await getDocs(q);
-      
-      const submissionsList = submissionsSnapshot.docs.map(doc => ({
-        id: doc.id,
-        ...doc.data()
-      }));
-      
-      setSubmissions(submissionsList);
-      setFilteredSubmissions(submissionsList);
-      setLoading(false);
-    } catch (err) {
-      console.error('Error fetching submissions:', err);
-      setError('Failed to load submissions. Please try again later.');
-      setLoading(false);
-    }
-  };
-
-  // Handle admin login
-  const handleLogin = (e) => {
+  const handleLogin = async (e) => {
     e.preventDefault();
-    // Simple password check - in production, use a secure authentication method
-    const adminPassword = 'hm2025admin'; // Replace with secure auth in production
-    
-    if (password === adminPassword) {
-      localStorage.setItem('hackmatrix_admin', 'true');
+    setLoading(true);
+    setError(null);
+    try {
+      const data = await api('admin/hackmatrix', { token: password });
+      setSubmissions(data);
+      setFilteredSubmissions(data);
       setIsAdmin(true);
-    } else {
-      alert('Invalid password');
+      setPassword('');
+    } catch (error) {
+      setError(error.message);
+    } finally {
+      setLoading(false);
     }
   };
 
   // Handle admin logout
   const handleLogout = () => {
-    localStorage.removeItem('hackmatrix_admin');
+    setSubmissions([]);
+    setFilteredSubmissions([]);
+    setSelectedSubmission(null);
     setIsAdmin(false);
   };
 
@@ -240,7 +192,7 @@ export default function ViewSubmissions() {
             <h2>Admin Login</h2>
             <form onSubmit={handleLogin} className={styles.loginForm}>
               <div className={styles.formGroup}>
-                <label htmlFor="password">Admin Password</label>
+                <label htmlFor="password">Reviewer token</label>
                 <input
                   type="password"
                   id="password"
@@ -249,7 +201,10 @@ export default function ViewSubmissions() {
                   required
                 />
               </div>
-              <button type="submit" className={styles.loginButton}>Login</button>
+              {error && <div className={styles.error} role="alert">{error}</div>}
+              <button type="submit" className={styles.loginButton} disabled={loading}>
+                {loading ? 'Loading…' : 'Login'}
+              </button>
             </form>
           </div>
         ) : (

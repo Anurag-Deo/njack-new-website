@@ -1,19 +1,13 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import styles from '../styles/report-cheating.module.css';
 
 import { Footer, Header } from '@/components';
-import Loader from '@/components/Loader';
 
 import Head from 'next/head';
 import Background from '@/components/Background';
-import { useRouter } from 'next/router';
-var bcrypt = require('bcryptjs');
+import { api } from '@/lib/api';
 
-export default function reportCheating({}) {
-  const router = useRouter();
-  //   useEffect(() => {
-  //     if (router.pathname !== pageLink) router.replace('/');
-  //   }, []);
+export default function ReportCheating() {
   return (
     <>
       <Head>
@@ -29,54 +23,26 @@ export default function reportCheating({}) {
   );
 }
 const ReportingForm = ({ children, style }) => {
-  // Testing SetReport
-  // useEffect(() => {
-  // console.log('Creating document');
-  // fetch('/api/setCheatingReport/', {
-  //   method: 'POST',
-  //   body: JSON.stringify({ report: { a: '123' }, pwd: '', id: '' })
-  // })
-  //   .then((res) => res.json())
-  //   .then((data) => console.log(data));
-  // }, []);
-
-  // Testing GetStatus
-  // useEffect(() => {
-  // fetch('/api/getCheatingReport/', {
-  //   method: 'POST',
-  //   body: JSON.stringify({ id: 'gCEEJz4joJfjpF9wVBDu' })
-  // })
-  //   .then((res) => res.json())
-  //   .then((data) => console.log(data));
-  // }, []);
   const [statusURL, setStatusURL] = useState(null);
   const [loading, setLoading] = useState(false);
-  const setReport = (e) => {
+  const [error, setError] = useState('');
+  const setReport = async (e) => {
     e.preventDefault();
+    const report = Object.fromEntries(new FormData(e.currentTarget));
     setLoading(true);
-    const formData = new FormData(document.querySelector('#cheatingReportForm'));
-    var report = {};
-    formData.forEach((value, key) => (report[key] = value));
-    report.status = 'Pending';
-    let currTime = new Date();
-    report.timestamp = currTime.toString();
-
-    console.log('Creating document');
-    fetch('/api/setCheatingReport/', {
-      method: 'POST',
-      body: JSON.stringify({ report: report, pwd: '', id: '' })
-    })
-      .then((res) => res.json())
-      .then((data) => {
-        setStatusURL('https://njack.iitp.ac.in/report/' + data.id);
-        console.log('https://njack.iitp.ac.in/report/' + data.id);
+    setError('');
+    try {
+      const { id } = await api('setCheatingReport', {
+        method: 'POST',
+        body: { report }
       });
-  };
-  useEffect(() => {
-    if (statusURL != null) {
+      setStatusURL(new URL(`/report/${encodeURIComponent(id)}`, window.location.origin).href);
+    } catch (error) {
+      setError(error.message);
+    } finally {
       setLoading(false);
     }
-  }, [statusURL]);
+  };
   const StatusURLCard = () => {
     return (
       <div className={styles.statusURL}>
@@ -105,10 +71,7 @@ const ReportingForm = ({ children, style }) => {
   };
   return (
     <>
-      {loading ? (
-        <Loader />
-      ) : (
-        <div>
+      <div>
           {statusURL != null ? (
             <StatusURLCard></StatusURLCard>
           ) : (
@@ -150,13 +113,13 @@ const ReportingForm = ({ children, style }) => {
                   </label>
                   <input type="text" id="comments" name="comments" />
                 </div>
-                <input type="submit" value="Submit" />
+                {error && <p role="alert">{error}</p>}
+                <input type="submit" value={loading ? 'Submitting…' : 'Submit'} disabled={loading} />
               </form>
               {children}
             </div>
           )}
-        </div>
-      )}
+      </div>
     </>
   );
 };

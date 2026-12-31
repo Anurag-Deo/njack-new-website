@@ -8,6 +8,7 @@ import Head from 'next/head';
 import Background from '@/components/Background';
 import { useRouter } from 'next/router';
 import Link from 'next/link';
+import { api } from '@/lib/api';
 
 
 
@@ -95,39 +96,6 @@ const SubmissionForm = ({ children, style }) => {
   }, [submissionURL, isExpired]);
 
 
-  const saveToFirestoreViaAPI = async (formData) => {
-    try {
-      const response = await fetch('/api/hackmatrix', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          report: formData,
-          pwd: "", // Not using password for regular submissions
-          id: ""   // Let the system generate an ID
-        }),
-      });
-      console.log(formData)
-      if (!response.ok) {
-        throw new Error('Network response was not ok');
-      }else{
-        alert(
-          "Solution Submitted Successfully"
-        )
-      }
-      
-      const data = await response.json();
-      return {
-        success: true,
-        id: data.id,
-      };
-    } catch (error) {
-      console.error('Error saving to Firestore via API:', error);
-      throw error;
-    }
-  };
-
   const handleSubmission = async (e) => {
     e.preventDefault();
     if(wordCountLocal > 1000){
@@ -149,15 +117,15 @@ const SubmissionForm = ({ children, style }) => {
     
     try {
 
-      const result = await saveToFirestoreViaAPI(formData);
+      const result = await api('hackmatrix', { method: 'POST', body: { report: formData } });
       
       if (result.success) {
         setSubmissionId(result.id);
-        setSubmissionURL(result.submissionUrl);
+        setSubmissionURL('/hackmatrix/submission');
       }
     } catch (error) {
       console.error('Submission error:', error);
-      alert('An error occurred while submitting your project. Please try again.');
+      alert(error.message);
     } finally {
       setLoading(false);
     }
